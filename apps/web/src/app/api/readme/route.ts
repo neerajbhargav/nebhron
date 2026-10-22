@@ -1,13 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
 import { fetchReadmeFromGitHub } from "@/lib/readme-fetch";
+import { isGitHubName } from "@/lib/auth/policy";
 
 export async function GET(request: NextRequest) {
   const owner = request.nextUrl.searchParams.get("owner");
   const repo = request.nextUrl.searchParams.get("repo");
 
-  if (!owner || !repo) {
+  // owner and repo end up in a GitHub URL and a cache file path.
+  if (!isGitHubName(owner) || !isGitHubName(repo)) {
     return NextResponse.json(
-      { error: "owner and repo query params required" },
+      { error: "owner and repo must be GitHub names" },
       { status: 400 },
     );
   }

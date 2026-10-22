@@ -35,3 +35,10 @@ export function resourceSubmissionRow(
     status: "pending" as const,
   };
 }
+
+const GITHUB_NAME = /^[A-Za-z0-9_.-]{1,100}$/;
+
+/** True for a plausible GitHub owner or repo name (no slashes, no "." or ".."). */
+export function isGitHubName(value: string | null): value is string {
+  return value != null && GITHUB_NAME.test(value) && value !== "." && value !== "..";
+}
