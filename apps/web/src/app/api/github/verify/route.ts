@@ -3,8 +3,8 @@ import { getRequestUser } from "@/lib/auth/request-user";
 import { verifyGitHubRepoAccess, fetchRepoFile, parseGitHubRepoUrl } from "@/lib/auth/github-verify";
 
 export async function POST(request: Request) {
-  const { user, providerToken, requiresAuth } = await getRequestUser();
-  if (requiresAuth && !user) {
+  const { user, providerToken } = await getRequestUser();
+  if (!user) {
     return NextResponse.json({ error: "Not authenticated" }, { status: 401 });
   }
 

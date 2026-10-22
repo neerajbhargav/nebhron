@@ -29,6 +29,11 @@ export async function getServerSession() {
   const supabase = await createServerSupabaseClient();
   if (!supabase) return { user: null, session: null, providerToken: null as string | null };
 
+  // getUser() checks the token with Supabase Auth; getSession() only reads
+  // the cookie, so its user is not trusted for identity.
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
   const {
     data: { session },
   } = await supabase.auth.getSession();
@@ -39,8 +44,8 @@ export async function getServerSession() {
     null;
 
   return {
-    user: session?.user ?? null,
+    user,
     session,
-    providerToken,
+    providerToken: user ? providerToken : null,
   };
 }
