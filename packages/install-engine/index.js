@@ -91,11 +91,9 @@ export function resolveInstallPath(agent, resourceType) {
  * Anything not listed here is left for the user to configure by hand.
  */
 export const MCP_SERVERS = {
-  nebhron: { command: "npx", args: ["-y", "@nebhron/mcp"] },
   supabase: { command: "npx", args: ["-y", "@supabase/mcp-server-supabase"] },
   vercel: { url: "https://mcp.vercel.com" },
   context7: { command: "npx", args: ["-y", "@upstash/context7-mcp"] },
-  github: { command: "npx", args: ["-y", "@modelcontextprotocol/server-github"] },
   notion: { command: "npx", args: ["-y", "@notionhq/notion-mcp-server"] },
 };
 

@@ -53,35 +53,6 @@
   ],
   "resources": [
     {
-      "slug": "nextjs-app-router",
-      "name": "Next.js App Router",
-      "type": "skill",
-      "description": "Patterns and conventions for Next.js 15 App Router \u2014 routing, server components, caching, and data fetching.",
-      "publisher": "vercel-labs",
-      "version": "1.0.0",
-      "tags": [
-        "nextjs",
-        "react",
-        "web",
-        "app-router"
-      ],
-      "category": "web",
-      "stars": 28951,
-      "installs": 0,
-      "verified": true,
-      "runtimes": [
-        "cursor",
-        "claude",
-        "codex"
-      ],
-      "install": {
-        "command": "npx skills add vercel-labs/agent-skills/nextjs"
-      },
-      "links": {
-        "github": "https://github.com/vercel-labs/agent-skills"
-      }
-    },
-    {
       "slug": "react-best-practices",
       "name": "React Best Practices",
       "type": "skill",
@@ -94,7 +65,7 @@
         "performance"
       ],
       "category": "web",
-      "stars": 28951,
+      "stars": 32781,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -103,7 +74,7 @@
         "codex"
       ],
       "install": {
-        "command": "npx skills add vercel-labs/agent-skills/react"
+        "command": "npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices"
       },
       "links": {
         "github": "https://github.com/vercel-labs/agent-skills"
@@ -114,7 +85,7 @@
       "name": "Vercel AI SDK",
       "type": "skill",
       "description": "Build AI-powered apps with the Vercel AI SDK \u2014 streaming, tools, agents, and provider routing.",
-      "publisher": "vercel-labs",
+      "publisher": "vercel",
       "version": "1.0.0",
       "tags": [
         "ai",
@@ -123,7 +94,7 @@
         "agents"
       ],
       "category": "ai",
-      "stars": 28951,
+      "stars": 27439,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -132,10 +103,10 @@
         "codex"
       ],
       "install": {
-        "command": "npx skills add vercel-labs/agent-skills/ai-sdk"
+        "command": "npx skills add vercel/ai --skill ai-sdk"
       },
       "links": {
-        "github": "https://github.com/vercel-labs/agent-skills"
+        "github": "https://github.com/vercel/ai"
       }
     },
     {
@@ -151,7 +122,7 @@
         "database"
       ],
       "category": "database",
-      "stars": 2330,
+      "stars": 2903,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -160,7 +131,7 @@
         "codex"
       ],
       "install": {
-        "command": "npx skills add supabase/agent-skills/postgres"
+        "command": "npx skills add supabase/agent-skills --skill supabase-postgres-best-practices"
       },
       "links": {
         "github": "https://github.com/supabase/agent-skills"
@@ -179,7 +150,7 @@
         "auth"
       ],
       "category": "database",
-      "stars": 2330,
+      "stars": 2903,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -206,9 +177,9 @@
         "guidelines"
       ],
       "category": "ai",
-      "stars": 190941,
+      "stars": 222008,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -234,7 +205,7 @@
         "examples"
       ],
       "category": "ai",
-      "stars": 160368,
+      "stars": 182798,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -242,7 +213,7 @@
         "claude"
       ],
       "install": {
-        "command": "npx skills add anthropics/skills/examples"
+        "command": "npx skills add anthropics/skills"
       },
       "links": {
         "github": "https://github.com/anthropics/skills"
@@ -250,10 +221,10 @@
     },
     {
       "slug": "playwright-testing",
-      "name": "Playwright E2E Testing",
+      "name": "Playwright CLI",
       "type": "skill",
-      "description": "End-to-end testing patterns with Playwright \u2014 selectors, fixtures, and CI integration.",
-      "publisher": "vercel-labs",
+      "description": "Drive a browser and work with Playwright tests through the Playwright CLI: open pages, interact, and run test suites.",
+      "publisher": "microsoft",
       "version": "1.0.0",
       "tags": [
         "testing",
@@ -261,7 +232,7 @@
         "e2e"
       ],
       "category": "testing",
-      "stars": 28951,
+      "stars": 14474,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -270,10 +241,10 @@
         "codex"
       ],
       "install": {
-        "command": "npx skills add vercel-labs/agent-skills/playwright"
+        "command": "npx skills add microsoft/playwright-cli --skill playwright-cli"
       },
       "links": {
-        "github": "https://github.com/vercel-labs/agent-skills"
+        "github": "https://github.com/microsoft/playwright-cli"
       }
     },
     {
@@ -292,7 +263,7 @@
       "category": "devops",
       "stars": 0,
       "installs": 0,
-      "verified": true,
+      "verified": false,
       "runtimes": [
         "cursor",
         "claude",
@@ -319,7 +290,7 @@
         "mcp"
       ],
       "category": "database",
-      "stars": 2800,
+      "stars": 2968,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -347,7 +318,7 @@
         "devops"
       ],
       "category": "devops",
-      "stars": 31370,
+      "stars": 33831,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -376,7 +347,7 @@
         "productivity"
       ],
       "category": "ai",
-      "stars": 4512,
+      "stars": 4673,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -404,7 +375,7 @@
         "libraries"
       ],
       "category": "ai",
-      "stars": 58944,
+      "stars": 63456,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -435,7 +406,7 @@
       "category": "ai",
       "stars": 0,
       "installs": 0,
-      "verified": true,
+      "verified": false,
       "runtimes": [
         "cursor",
         "claude",
@@ -443,33 +414,7 @@
       ],
       "install": {
         "mcp": "nebhron",
-        "hint": "npx -y @nebhron/mcp \u2014 see docs/MCP_SETUP.md"
-      }
-    },
-    {
-      "slug": "nextjs-cursor-rules",
-      "name": "Next.js Cursor Rules",
-      "type": "rule",
-      "description": "Cursor rules for Next.js 15 projects \u2014 App Router conventions, caching, and server component patterns.",
-      "publisher": "vercel-labs",
-      "version": "1.0.0",
-      "tags": [
-        "nextjs",
-        "cursor",
-        "rules"
-      ],
-      "category": "web",
-      "stars": 28951,
-      "installs": 0,
-      "verified": true,
-      "runtimes": [
-        "cursor"
-      ],
-      "install": {
-        "command": "npx skills add vercel-labs/agent-skills/nextjs-rules"
-      },
-      "links": {
-        "github": "https://github.com/vercel-labs/agent-skills"
+        "hint": "Not on npm yet. From a clone of this repo: npm run build, then point your agent at node apps/mcp/dist/index.js (see docs/MCP_SETUP.md)."
       }
     },
     {
@@ -477,7 +422,7 @@
       "name": "Vitest Unit Testing",
       "type": "skill",
       "description": "Unit and component testing with Vitest \u2014 mocks, snapshots, and coverage for modern JS stacks.",
-      "publisher": "vercel-labs",
+      "publisher": "antfu",
       "version": "1.0.0",
       "tags": [
         "testing",
@@ -485,7 +430,7 @@
         "unit"
       ],
       "category": "testing",
-      "stars": 28951,
+      "stars": 5996,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -494,10 +439,10 @@
         "codex"
       ],
       "install": {
-        "command": "npx skills add vercel-labs/agent-skills/vitest"
+        "command": "npx skills add antfu/skills --skill vitest"
       },
       "links": {
-        "github": "https://github.com/vercel-labs/agent-skills"
+        "github": "https://github.com/antfu/skills"
       }
     },
     {
@@ -505,7 +450,7 @@
       "name": "Deployment Expert",
       "type": "skill",
       "description": "Vercel deployment strategies, CI/CD pipelines, preview URLs, env vars, and rollback patterns.",
-      "publisher": "vercel-labs",
+      "publisher": "vercel",
       "version": "1.0.0",
       "tags": [
         "deploy",
@@ -514,7 +459,7 @@
         "devops"
       ],
       "category": "devops",
-      "stars": 28951,
+      "stars": 311,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -522,10 +467,10 @@
         "claude"
       ],
       "install": {
-        "command": "npx skills add vercel-labs/agent-skills/deployments-cicd"
+        "command": "npx skills add vercel/vercel-plugin --skill deployments-cicd"
       },
       "links": {
-        "github": "https://github.com/vercel-labs/agent-skills"
+        "github": "https://github.com/vercel/vercel-plugin"
       }
     },
     {
@@ -541,9 +486,9 @@
         "writing"
       ],
       "category": "research",
-      "stars": 37360,
+      "stars": 53369,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -569,9 +514,9 @@
         "engineering"
       ],
       "category": "research",
-      "stars": 10613,
+      "stars": 13797,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -597,9 +542,9 @@
         "design"
       ],
       "category": "design",
-      "stars": 6405,
+      "stars": 7473,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -625,9 +570,9 @@
         "prompting"
       ],
       "category": "ai",
-      "stars": 88174,
+      "stars": 114167,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -653,9 +598,9 @@
         "audit"
       ],
       "category": "marketing",
-      "stars": 6883,
+      "stars": 10293,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -681,9 +626,9 @@
         "audit"
       ],
       "category": "marketing",
-      "stars": 11075,
+      "stars": 19611,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -709,9 +654,9 @@
         "skills-pack"
       ],
       "category": "web",
-      "stars": 10536,
+      "stars": 11993,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -737,9 +682,9 @@
         "plugins"
       ],
       "category": "ai",
-      "stars": 22227,
+      "stars": 28505,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -766,9 +711,9 @@
         "harness"
       ],
       "category": "ai",
-      "stars": 228626,
+      "stars": 285814,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -794,16 +739,16 @@
         "multi-runtime"
       ],
       "category": "ai",
-      "stars": 82460,
+      "stars": 131813,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
         "codex"
       ],
       "install": {
-        "command": "npx skills add Graphify-Labs/graphify"
+        "hint": "Not a skills-CLI package. Install with uv tool install graphifyy, then run graphify install (needs Python 3.10+)."
       },
       "links": {
         "github": "https://github.com/Graphify-Labs/graphify"
@@ -822,9 +767,9 @@
         "editing"
       ],
       "category": "marketing",
-      "stars": 28753,
+      "stars": 59348,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -850,9 +795,9 @@
         "social"
       ],
       "category": "research",
-      "stars": 51597,
+      "stars": 65015,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -879,9 +824,9 @@
         "seo"
       ],
       "category": "marketing",
-      "stars": 37689,
+      "stars": 55853,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -907,9 +852,9 @@
         "productivity"
       ],
       "category": "workspace",
-      "stars": 40957,
+      "stars": 49890,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -935,9 +880,9 @@
         "workflow"
       ],
       "category": "workspace",
-      "stars": 25206,
+      "stars": 27571,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -963,9 +908,9 @@
         "agents"
       ],
       "category": "research",
-      "stars": 30700,
+      "stars": 53626,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -991,9 +936,9 @@
         "conversion"
       ],
       "category": "ai",
-      "stars": 14431,
+      "stars": 15195,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -1019,9 +964,9 @@
         "skills"
       ],
       "category": "ai",
-      "stars": 15,
+      "stars": 25,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -1048,7 +993,7 @@
         "memory"
       ],
       "category": "ai",
-      "stars": 88349,
+      "stars": 91462,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1078,7 +1023,7 @@
         "testing"
       ],
       "category": "testing",
-      "stars": 34964,
+      "stars": 38483,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1108,7 +1053,7 @@
         "research"
       ],
       "category": "research",
-      "stars": 4696,
+      "stars": 5158,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1137,7 +1082,7 @@
         "devops"
       ],
       "category": "devops",
-      "stars": 3933,
+      "stars": 4402,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1166,9 +1111,9 @@
         "security"
       ],
       "category": "security",
-      "stars": 10037,
+      "stars": 13077,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -1195,9 +1140,9 @@
         "security"
       ],
       "category": "security",
-      "stars": 9472,
+      "stars": 11469,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",
@@ -1225,9 +1170,9 @@
         "mcp"
       ],
       "category": "ai",
-      "stars": 154,
+      "stars": 195,
       "installs": 0,
-      "verified": false,
+      "verified": true,
       "runtimes": [
         "cursor",
         "claude",

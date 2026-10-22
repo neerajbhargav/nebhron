@@ -42,7 +42,7 @@ server.tool(
   "get_resource",
   "Get a single marketplace resource by slug",
   {
-    slug: z.string().describe("Resource slug, e.g. nextjs-app-router"),
+    slug: z.string().describe("Resource slug, e.g. react-best-practices"),
   },
   async ({ slug }) => {
     const resource = getResource(slug);

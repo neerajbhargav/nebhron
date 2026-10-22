@@ -1,0 +1,915 @@
+{
+  "checkedAt": "2026-10-22T03:39:59.205Z",
+  "resources": 44,
+  "passed": 38,
+  "failed": 0,
+  "skipped": 6,
+  "bundles": [
+    {
+      "slug": "ai-agent-toolkit",
+      "status": "pass",
+      "missing": []
+    },
+    {
+      "slug": "fullstack-web-dev",
+      "status": "pass",
+      "missing": []
+    },
+    {
+      "slug": "marketing-stack",
+      "status": "pass",
+      "missing": []
+    },
+    {
+      "slug": "research-stack",
+      "status": "pass",
+      "missing": []
+    },
+    {
+      "slug": "security-stack",
+      "status": "pass",
+      "missing": []
+    },
+    {
+      "slug": "supabase-stack",
+      "status": "pass",
+      "missing": []
+    },
+    {
+      "slug": "workspace-stack",
+      "status": "pass",
+      "missing": []
+    }
+  ],
+  "results": [
+    {
+      "slug": "react-best-practices",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add vercel-labs/agent-skills --skill vercel-react-best-practices"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "vercel-labs/agent-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "skills/react-best-practices/SKILL.md"
+        }
+      ],
+      "repo": "vercel-labs/agent-skills",
+      "stars": 32781,
+      "sha": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "status": "pass"
+    },
+    {
+      "slug": "vercel-ai-sdk",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add vercel/ai --skill ai-sdk"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "vercel/ai"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "skills/use-ai-sdk/SKILL.md"
+        }
+      ],
+      "repo": "vercel/ai",
+      "stars": 27439,
+      "sha": "36e4ce7c7f4c2a51676167634adb8c4eb3b18e77",
+      "status": "pass"
+    },
+    {
+      "slug": "supabase-postgres",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add supabase/agent-skills --skill supabase-postgres-best-practices"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "supabase/agent-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "skills/supabase-postgres-best-practices/SKILL.md"
+        }
+      ],
+      "repo": "supabase/agent-skills",
+      "stars": 2903,
+      "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "status": "pass"
+    },
+    {
+      "slug": "supabase-agent-skills",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add supabase/agent-skills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "supabase/agent-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "2 SKILL.md file(s)"
+        }
+      ],
+      "repo": "supabase/agent-skills",
+      "stars": 2903,
+      "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "status": "pass"
+    },
+    {
+      "slug": "karpathy-guidelines",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add multica-ai/andrej-karpathy-skills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "multica-ai/andrej-karpathy-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "1 SKILL.md file(s)"
+        }
+      ],
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "stars": 222008,
+      "sha": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+      "status": "pass"
+    },
+    {
+      "slug": "anthropic-skills-examples",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add anthropics/skills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "anthropics/skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "20 SKILL.md file(s)"
+        }
+      ],
+      "repo": "anthropics/skills",
+      "stars": 182798,
+      "sha": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "status": "pass"
+    },
+    {
+      "slug": "playwright-testing",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add microsoft/playwright-cli --skill playwright-cli"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "microsoft/playwright-cli"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "skills/playwright-cli/SKILL.md"
+        }
+      ],
+      "repo": "microsoft/playwright-cli",
+      "stars": 14474,
+      "sha": "b1a5903c5b633b8c9f843ad7b629c2a78437040c",
+      "status": "pass"
+    },
+    {
+      "slug": "vercel-deploy",
+      "type": "mcp",
+      "checks": [],
+      "status": "skip"
+    },
+    {
+      "slug": "supabase-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "supabase/mcp"
+        },
+        {
+          "name": "npm-package",
+          "ok": true,
+          "detail": "npm @supabase/mcp-server-supabase@0.14.0"
+        }
+      ],
+      "repo": "supabase/mcp",
+      "stars": 2968,
+      "status": "pass"
+    },
+    {
+      "slug": "github-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "github/github-mcp-server"
+        }
+      ],
+      "repo": "github/github-mcp-server",
+      "stars": 33831,
+      "status": "pass"
+    },
+    {
+      "slug": "notion-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "makenotion/notion-mcp-server"
+        },
+        {
+          "name": "npm-package",
+          "ok": true,
+          "detail": "npm @notionhq/notion-mcp-server@2.5.2"
+        }
+      ],
+      "repo": "makenotion/notion-mcp-server",
+      "stars": 4673,
+      "status": "pass"
+    },
+    {
+      "slug": "context7-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "upstash/context7"
+        },
+        {
+          "name": "npm-package",
+          "ok": true,
+          "detail": "npm @upstash/context7-mcp@4.4.4"
+        }
+      ],
+      "repo": "upstash/context7",
+      "stars": 63456,
+      "status": "pass"
+    },
+    {
+      "slug": "nebhron-mcp",
+      "type": "mcp",
+      "checks": [],
+      "status": "skip"
+    },
+    {
+      "slug": "vitest-testing",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add antfu/skills --skill vitest"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "antfu/skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "skills/vitest/SKILL.md"
+        }
+      ],
+      "repo": "antfu/skills",
+      "stars": 5996,
+      "sha": "feb0f3aba6566426f12230e7fc7a10d97c1293bb",
+      "status": "pass"
+    },
+    {
+      "slug": "deployment-expert",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add vercel/vercel-plugin --skill deployments-cicd"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "vercel/vercel-plugin"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "skills/deployments-cicd/SKILL.md"
+        }
+      ],
+      "repo": "vercel/vercel-plugin",
+      "stars": 311,
+      "sha": "6400c27898f28197a235fc1c93ecf53d86df2d40",
+      "status": "pass"
+    },
+    {
+      "slug": "academic-research-skills",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add Imbad0202/academic-research-skills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "Imbad0202/academic-research-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "5 SKILL.md file(s)"
+        }
+      ],
+      "repo": "Imbad0202/academic-research-skills",
+      "stars": 53369,
+      "sha": "3224a27a2571cefef0fddfd437004cb006f2b0cb",
+      "status": "pass"
+    },
+    {
+      "slug": "ai-research-skills",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add Orchestra-Research/AI-Research-SKILLs"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "Orchestra-Research/AI-Research-SKILLs"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "98 SKILL.md file(s)"
+        }
+      ],
+      "repo": "Orchestra-Research/AI-Research-SKILLs",
+      "stars": 13797,
+      "sha": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
+      "status": "pass"
+    },
+    {
+      "slug": "architecture-diagram-generator",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add Cocoon-AI/architecture-diagram-generator"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "Cocoon-AI/architecture-diagram-generator"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "1 SKILL.md file(s)"
+        }
+      ],
+      "repo": "Cocoon-AI/architecture-diagram-generator",
+      "stars": 7473,
+      "sha": "4b9087d55268c79a935105439dbcd37b630fc3f3",
+      "status": "pass"
+    },
+    {
+      "slug": "caveman",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add JuliusBrussee/caveman"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "JuliusBrussee/caveman"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "28 SKILL.md file(s)"
+        }
+      ],
+      "repo": "JuliusBrussee/caveman",
+      "stars": 114167,
+      "sha": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "status": "pass"
+    },
+    {
+      "slug": "claude-ads",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add AgriciDaniel/claude-ads"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "AgriciDaniel/claude-ads"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "34 SKILL.md file(s)"
+        }
+      ],
+      "repo": "AgriciDaniel/claude-ads",
+      "stars": 10293,
+      "sha": "fc3908e786c318776df89a3a098333da377364be",
+      "status": "pass"
+    },
+    {
+      "slug": "claude-seo",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add AgriciDaniel/claude-seo"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "AgriciDaniel/claude-seo"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "35 SKILL.md file(s)"
+        }
+      ],
+      "repo": "AgriciDaniel/claude-seo",
+      "stars": 19611,
+      "sha": "23a2a811f874361d228fc2681acfc0ad66272736",
+      "status": "pass"
+    },
+    {
+      "slug": "claude-skills-jeffallan",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add Jeffallan/claude-skills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "Jeffallan/claude-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "67 SKILL.md file(s)"
+        }
+      ],
+      "repo": "Jeffallan/claude-skills",
+      "stars": 11993,
+      "sha": "02b05028ba6c93f7aed45314b15c0dd5abead9d6",
+      "status": "pass"
+    },
+    {
+      "slug": "claude-skills-collection",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add alirezarezvani/claude-skills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "alirezarezvani/claude-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "866 SKILL.md file(s)"
+        }
+      ],
+      "repo": "alirezarezvani/claude-skills",
+      "stars": 28505,
+      "sha": "27cfcd0fb0a41f60adffcbd5271fdf8839f86ed2",
+      "status": "pass"
+    },
+    {
+      "slug": "ecc",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add affaan-m/ECC"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "affaan-m/ECC"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "1062 SKILL.md file(s)"
+        }
+      ],
+      "repo": "affaan-m/ECC",
+      "stars": 285814,
+      "sha": "90606c8315ee09cafc303515c5f33024db6b9882",
+      "status": "pass"
+    },
+    {
+      "slug": "graphify",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "Graphify-Labs/graphify"
+        }
+      ],
+      "repo": "Graphify-Labs/graphify",
+      "stars": 131813,
+      "status": "pass"
+    },
+    {
+      "slug": "humanizer-writing",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add blader/humanizer"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "blader/humanizer"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "1 SKILL.md file(s)"
+        }
+      ],
+      "repo": "blader/humanizer",
+      "stars": 59348,
+      "sha": "8c307f367c91bd974002f10f2be2965d642c13df",
+      "status": "pass"
+    },
+    {
+      "slug": "last30days-research",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add mvanhorn/last30days-skill"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "mvanhorn/last30days-skill"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "1 SKILL.md file(s)"
+        }
+      ],
+      "repo": "mvanhorn/last30days-skill",
+      "stars": 65015,
+      "sha": "0f524f122b4cb3f90015e8043a9d7667d5c2ed5c",
+      "status": "pass"
+    },
+    {
+      "slug": "marketingskills-corey",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add coreyhaines31/marketingskills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "coreyhaines31/marketingskills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "52 SKILL.md file(s)"
+        }
+      ],
+      "repo": "coreyhaines31/marketingskills",
+      "stars": 55853,
+      "sha": "e85f3cbc2e4a79bf33b2a12e9bdd9087d414735b",
+      "status": "pass"
+    },
+    {
+      "slug": "obsidian-skills",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add kepano/obsidian-skills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "kepano/obsidian-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "6 SKILL.md file(s)"
+        }
+      ],
+      "repo": "kepano/obsidian-skills",
+      "stars": 49890,
+      "sha": "3ccff5338ea700537839b21900aa5358a0402c98",
+      "status": "pass"
+    },
+    {
+      "slug": "planning-with-files",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add OthmanAdi/planning-with-files"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "OthmanAdi/planning-with-files"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "18 SKILL.md file(s)"
+        }
+      ],
+      "repo": "OthmanAdi/planning-with-files",
+      "stars": 27571,
+      "sha": "de837a95cc845b6341a6cbfd902a89a8190c568e",
+      "status": "pass"
+    },
+    {
+      "slug": "scientific-agent-skills",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add K-Dense-AI/scientific-agent-skills"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "K-Dense-AI/scientific-agent-skills"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "177 SKILL.md file(s)"
+        }
+      ],
+      "repo": "K-Dense-AI/scientific-agent-skills",
+      "stars": 53626,
+      "sha": "593377bb048752abb0152deab9fbb1083a6087df",
+      "status": "pass"
+    },
+    {
+      "slug": "skill-seekers",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add yusufkaraaslan/Skill_Seekers"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "yusufkaraaslan/Skill_Seekers"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "26 SKILL.md file(s)"
+        }
+      ],
+      "repo": "yusufkaraaslan/Skill_Seekers",
+      "stars": 15195,
+      "sha": "5b5d8dfca263fa76e6daae9f292890b311ef36aa",
+      "status": "pass"
+    },
+    {
+      "slug": "skills-repo",
+      "type": "skill",
+      "checks": [
+        {
+          "name": "install-command",
+          "ok": true,
+          "detail": "npx skills add spencerpauly/skills-repo"
+        },
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "spencerpauly/skills-repo"
+        },
+        {
+          "name": "skill-path",
+          "ok": true,
+          "detail": "6 SKILL.md file(s)"
+        }
+      ],
+      "repo": "spencerpauly/skills-repo",
+      "stars": 25,
+      "sha": "9b95990cfcba1f9ef46f17656c580f473a9e3f9f",
+      "status": "pass"
+    },
+    {
+      "slug": "mcp-servers",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "modelcontextprotocol/servers"
+        }
+      ],
+      "repo": "modelcontextprotocol/servers",
+      "stars": 91462,
+      "status": "pass"
+    },
+    {
+      "slug": "playwright-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "microsoft/playwright-mcp"
+        }
+      ],
+      "repo": "microsoft/playwright-mcp",
+      "stars": 38483,
+      "status": "pass"
+    },
+    {
+      "slug": "exa-search-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "exa-labs/exa-mcp-server"
+        }
+      ],
+      "repo": "exa-labs/exa-mcp-server",
+      "stars": 5158,
+      "status": "pass"
+    },
+    {
+      "slug": "cloudflare-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "cloudflare/mcp-server-cloudflare"
+        }
+      ],
+      "repo": "cloudflare/mcp-server-cloudflare",
+      "stars": 4402,
+      "status": "pass"
+    },
+    {
+      "slug": "ida-pro-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "mrexodia/ida-pro-mcp"
+        }
+      ],
+      "repo": "mrexodia/ida-pro-mcp",
+      "stars": 13077,
+      "status": "pass"
+    },
+    {
+      "slug": "ghidra-mcp",
+      "type": "mcp",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "LaurieWired/GhidraMCP"
+        }
+      ],
+      "repo": "LaurieWired/GhidraMCP",
+      "stars": 11469,
+      "status": "pass"
+    },
+    {
+      "slug": "kilo-marketplace",
+      "type": "directory",
+      "checks": [
+        {
+          "name": "github-repo",
+          "ok": true,
+          "detail": "Kilo-Org/kilo-marketplace"
+        }
+      ],
+      "repo": "Kilo-Org/kilo-marketplace",
+      "stars": 195,
+      "status": "pass"
+    },
+    {
+      "slug": "skills-over-mcp",
+      "type": "directory",
+      "checks": [],
+      "status": "skip"
+    },
+    {
+      "slug": "mcp-market",
+      "type": "directory",
+      "checks": [],
+      "status": "skip"
+    },
+    {
+      "slug": "lobehub-skills",
+      "type": "directory",
+      "checks": [],
+      "status": "skip"
+    },
+    {
+      "slug": "contextbolt-mcp-directory",
+      "type": "directory",
+      "checks": [],
+      "status": "skip"
+    }
+  ]
+}
