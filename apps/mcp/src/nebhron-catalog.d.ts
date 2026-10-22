@@ -39,6 +39,7 @@ declare module "@nebhron/catalog" {
       name: string;
       description: string;
       tags: string[];
+      verified: boolean;
       install: ReturnType<typeof getInstallInfo>;
     }>;
     manifest: Record<string, unknown>;
