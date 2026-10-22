@@ -13,3 +13,25 @@ export function pickRequestUser<U>(
   if (configured) return { user: sessionUser, localDev: false };
   return { user: null, localDev: nodeEnv !== "production" };
 }
+
+/**
+ * The resource_submissions row. `verified` comes from the server-side
+ * GitHub ownership check; any `verified` in the request body is ignored.
+ */
+export function resourceSubmissionRow(
+  body: Record<string, unknown>,
+  userId: string,
+  verified: boolean,
+) {
+  return {
+    user_id: userId,
+    slug: String(body.slug),
+    name: String(body.name),
+    type: String(body.type),
+    description: String(body.description ?? ""),
+    github_repo: String(body.githubRepo),
+    manifest: (body.manifest as Record<string, unknown> | undefined) ?? {},
+    verified,
+    status: "pending" as const,
+  };
+}

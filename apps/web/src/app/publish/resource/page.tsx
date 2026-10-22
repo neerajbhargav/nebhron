@@ -60,7 +60,6 @@ export default function PublishResourcePage() {
         type,
         description,
         githubRepo: repoUrl,
-        verified,
         manifest: yamlPreview ? { raw: yamlPreview } : {},
       }),
     });
