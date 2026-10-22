@@ -2,7 +2,7 @@
   "name": "nebhron",
   "version": "0.1.0",
   "private": true,
-  "description": "Nebhron — Harness. Agent skills & bundle marketplace.",
+  "description": "Nebhron: a checked catalog of agent skills and MCP servers, with a CLI and an MCP server.",
   "workspaces": [
     "apps/*",
     "packages/*"
@@ -13,7 +13,10 @@
     "build": "npm run build --workspaces --if-present",
     "lint": "npm run lint --workspaces --if-present",
     "nebhron": "node packages/cli/bin/nebhron.js",
-    "fetch-updates": "node scripts/fetch-ai-updates.mjs"
+    "fetch-updates": "node scripts/fetch-ai-updates.mjs",
+    "test": "npm run build -w @nebhron/mcp && node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"packages/*/test/*.test.js\" \"apps/mcp/test/*.test.js\" \"apps/web/test/*.test.mjs\"",
+    "typecheck": "tsc --noEmit -p apps/web && tsc --noEmit -p apps/mcp",
+    "verify": "node packages/cli/bin/nebhron.js verify"
   },
   "engines": {
     "node": ">=20"
