@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { PageWithBackground } from "@/components/PageBackground";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import { Card, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 
 export default function PublishHubPage() {
   return (
