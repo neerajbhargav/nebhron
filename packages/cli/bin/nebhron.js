@@ -7,6 +7,7 @@ import {
   initProject,
   addResource,
   doctorCheck,
+  verifyCommand,
 } from "../commands/index.js";
 
 const [, , command, ...args] = process.argv;
@@ -21,6 +22,7 @@ Usage:
   nebhron add <url>             Stash a GitHub repo or URL
   nebhron stash [list|add|rm]   Manage stashed resources
   nebhron doctor                Check agent setup health
+  nebhron verify [--write]      Check catalog repos, skill paths and npm packages
 
 Options:
   --apply                      Run installs (skills + MCP merge)
@@ -70,6 +72,9 @@ async function main() {
         break;
       case "doctor":
         await doctorCheck();
+        break;
+      case "verify":
+        if (!(await verifyCommand(args))) process.exitCode = 1;
         break;
       default:
         console.error(`Unknown command: ${command}`);
