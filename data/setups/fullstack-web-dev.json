@@ -1,7 +1,7 @@
 {
   "id": "fullstack-web-dev",
   "name": "Full-Stack Web Dev",
-  "description": "Fullstack web development — React and Next.js performance guidelines, Supabase Postgres, and Vercel deployment MCP.",
+  "description": "Fullstack web development: React and Next.js performance guidelines, Supabase Postgres, and Vercel deployment MCP.",
   "bundle": "fullstack-web-dev",
   "publisher": "nebhron",
   "tags": ["nextjs", "supabase", "vercel", "web"],

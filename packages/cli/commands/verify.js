@@ -221,7 +221,7 @@ export async function verifyCommand(args = []) {
     token: process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN,
   });
 
-  console.log(`nebhron verify — checking ${catalog.resources.length} catalog resources\n`);
+  console.log(`nebhron verify: checking ${catalog.resources.length} catalog resources\n`);
   let report;
   try {
     // With --write, flags are recomputed, so do not fail on the old ones.
@@ -234,11 +234,11 @@ export async function verifyCommand(args = []) {
   for (const r of report.results) {
     const bad = r.checks.filter((c) => !c.ok).map((c) => c.detail);
     if (r.status === "pass") console.log(`  ✓ ${r.slug}`);
-    else if (r.status === "skip") console.log(`  - ${r.slug} — no GitHub repo or package to check`);
-    else console.log(`  ✗ ${r.slug} — ${bad.join("; ")}`);
+    else if (r.status === "skip") console.log(`  - ${r.slug}: no GitHub repo or package to check`);
+    else console.log(`  ✗ ${r.slug}: ${bad.join("; ")}`);
   }
   for (const b of report.bundles.filter((x) => x.status === "fail")) {
-    console.log(`  ✗ bundle ${b.slug} — unknown refs: ${b.missing.join(", ")}`);
+    console.log(`  ✗ bundle ${b.slug} has unknown refs: ${b.missing.join(", ")}`);
   }
   const badBundles = report.bundles.filter((b) => b.status === "fail").length;
   console.log(
