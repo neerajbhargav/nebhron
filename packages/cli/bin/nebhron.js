@@ -41,10 +41,11 @@ async function main() {
     process.exit(0);
   }
 
+  let result;
   try {
     switch (command) {
       case "init":
-        await initProject({
+        result = await initProject({
           yes: process.argv.includes("-y") || process.argv.includes("--yes"),
           apply: process.argv.includes("--apply"),
         });
@@ -58,7 +59,7 @@ async function main() {
           console.error("Error: bundle slug required. Example: nebhron install fullstack-web-dev");
           process.exit(1);
         }
-        await installBundle(slug, { apply: process.argv.includes("--apply") });
+        result = await installBundle(slug, { apply: process.argv.includes("--apply") });
         break;
       }
       case "add":
@@ -75,6 +76,7 @@ async function main() {
         console.log(HELP.trim());
         process.exit(1);
     }
+    if (result?.failed?.length) process.exitCode = 1;
   } catch (err) {
     console.error("Error:", err instanceof Error ? err.message : err);
     process.exit(1);

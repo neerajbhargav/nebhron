@@ -85,3 +85,46 @@ export function resolveInstallPath(agent, resourceType) {
   }
   return p;
 }
+
+/**
+ * MCP servers that `install --apply` can write into an agent's MCP config.
+ * Anything not listed here is left for the user to configure by hand.
+ */
+export const MCP_SERVERS = {
+  nebhron: { command: "npx", args: ["-y", "@nebhron/mcp"] },
+  supabase: { command: "npx", args: ["-y", "@supabase/mcp-server-supabase"] },
+  vercel: { url: "https://mcp.vercel.com" },
+  context7: { command: "npx", args: ["-y", "@upstash/context7-mcp"] },
+  github: { command: "npx", args: ["-y", "@modelcontextprotocol/server-github"] },
+  notion: { command: "npx", args: ["-y", "@notionhq/notion-mcp-server"] },
+};
+
+const NAME = /^[A-Za-z0-9][A-Za-z0-9_.-]*$/;
+const ALLOWED = "npx skills add <owner>/<repo> [--skill <name>]";
+
+/**
+ * Turn a catalog install command into an argv array for execFile (no shell).
+ * Only one installer shape is allowed: `npx skills add <owner>/<repo>` plus
+ * optional `--skill <name>` pairs. Every token must match a strict pattern,
+ * so shell syntax such as `;`, `&&`, `$()` or quotes is rejected.
+ */
+export function parseInstallCommand(command) {
+  const argv = String(command ?? "").trim().split(/\s+/);
+  const [bin, tool, verb, source = "", ...rest] = argv;
+  if (bin !== "npx" || tool !== "skills" || verb !== "add") {
+    throw new Error(`Unsupported install command "${command}". Allowed: ${ALLOWED}`);
+  }
+  const parts = source.split("/");
+  if (parts.length !== 2 || !parts.every((p) => NAME.test(p))) {
+    throw new Error(`Unsupported skills source "${source}". Allowed: ${ALLOWED}`);
+  }
+  const skills = [];
+  for (let i = 0; i < rest.length; i += 2) {
+    if (rest[i] !== "--skill" || !NAME.test(rest[i + 1] ?? "")) {
+      const arg = rest[i] === "--skill" ? `--skill ${rest[i + 1] ?? ""}` : rest[i];
+      throw new Error(`Unsupported install argument "${arg}". Allowed: ${ALLOWED}`);
+    }
+    skills.push(rest[i + 1]);
+  }
+  return { file: "npx", args: argv.slice(1), owner: parts[0], repo: parts[1], skills };
+}
