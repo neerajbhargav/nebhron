@@ -39,7 +39,7 @@ Built by [Neeraj Bhargav](https://neerajbhargav.com), Forward Deployed AI Engine
 
 ```bash
 # Clone and run
-git clone https://github.com/neerajbhargav/harnez.git nebhron
+git clone https://github.com/neerajbhargav/nebhron.git
 cd nebhron && npm install
 
 # Scan your project, recommend + install a bundle

@@ -13,6 +13,6 @@ npx nebhron doctor                # check your agent setup
 
 Installs are dry runs unless you pass `--apply`. MCP servers are merged into your existing config, never replaced.
 
-Requires Node 20+. Source and the web catalog: https://github.com/neerajbhargav/harnez
+Requires Node 20+. Source and the web catalog: https://github.com/neerajbhargav/nebhron
 
 MIT © Neeraj Bhargav Rondla
