@@ -1,0 +1,28 @@
+{
+  "id": "ai-agent-toolkit",
+  "name": "AI Agent Toolkit",
+  "description": "Essential AI agent tooling — Vercel AI SDK, Anthropic examples, Context7 docs, and Nebhron marketplace MCP.",
+  "bundle": "ai-agent-toolkit",
+  "publisher": "nebhron",
+  "tags": ["ai", "agents", "mcp", "sdk"],
+  "agents": ["cursor", "claude", "codex"],
+  "featured": true,
+  "installCommand": "npx nebhron install ai-agent-toolkit --apply -y",
+  "mcpSnippet": {
+    "nebhron": {
+      "command": "npx",
+      "args": ["-y", "@nebhron/mcp"]
+    },
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp"]
+    }
+  },
+  "resources": [
+    "vercel-ai-sdk",
+    "anthropic-skills-examples",
+    "karpathy-guidelines",
+    "context7-mcp",
+    "nebhron-mcp"
+  ]
+}

@@ -1,0 +1,30 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.65rem 1.25rem;
+  background: color-mix(in srgb, var(--accent-primary) 12%, var(--bg-elevated));
+  border-bottom: 1px solid color-mix(in srgb, var(--accent-primary) 35%, var(--border-subtle));
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.link {
+  color: var(--accent-primary) !important;
+  font-weight: 500;
+}
+
+.dismiss {
+  background: transparent;
+  border: none;
+  color: var(--text-tertiary);
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 0.25rem;
+}
+
+.dismiss:hover {
+  color: var(--text-primary);
+}

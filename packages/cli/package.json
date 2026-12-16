@@ -1,0 +1,19 @@
+{
+  "name": "@nebhron/cli",
+  "version": "0.1.0",
+  "description": "Nebhron CLI \u2014 search, install, and stash agent bundles",
+  "type": "module",
+  "bin": {
+    "nebhron": "./bin/nebhron.js"
+  },
+  "main": "./bin/nebhron.js",
+  "dependencies": {
+    "@nebhron/catalog": "*",
+    "@nebhron/install-engine": "*",
+    "@nebhron/schema": "*"
+  },
+  "scripts": {
+    "build:publish": "node scripts/build-publish.mjs",
+    "test": "node --test test/"
+  }
+}

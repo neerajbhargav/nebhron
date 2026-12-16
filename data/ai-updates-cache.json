@@ -1,0 +1,447 @@
+{
+  "fetchedAt": "2026-07-12T17:52:12.837Z",
+  "items": [
+    {
+      "id": "8b32daa86337",
+      "title": "Apple’s failed self-driving car program left a legacy of powerful AI chips",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/964519/apple-silicon-self-driving-car-ai-m7-ultra",
+      "excerpt": "Apple's self-driving car program never really got off the ground, but it may have been what made the company's chips the powerful AI performers they are. Early in the development of the self-driving p…",
+      "publishedAt": "2026-07-12T16:27:06.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "3343e363d4b9",
+      "title": "The fight against AI data centers is just beginning",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/column/963346/ai-data-centers-fight",
+      "excerpt": "A yard sign opposing a planned data center is displayed along Route 54 in Mount Carmel Township Northumberland County. | Image: Getty Images This is The Stepback, a weekly newsletter breaking down one…",
+      "publishedAt": "2026-07-12T12:00:00.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "97e8fb8081fe",
+      "title": "sqlite-utils 4.1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/11/sqlite-utils/#atom-everything",
+      "excerpt": "Release: sqlite-utils 4.1 The first dot-release since 4.0 a few days ago , introducing a number of minor new features. sqlite-utils insert and sqlite-utils upsert now accept a --code option for provid…",
+      "publishedAt": "2026-07-11T23:50:20.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "015c66f9892c",
+      "title": "OpenAI bets on families as ChatGPT goes deeper into households",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/11/openai-bets-on-families-as-chatgpt-goes-deeper-into-households/",
+      "excerpt": "ChatGPT is hiring a dedicated product manager to build experiences for families, caregivers, and older adults, according to a job posting.",
+      "publishedAt": "2026-07-11T14:13:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "5fdf7a2e04f4",
+      "title": "Meta removes controversial AI feature on Instagram after backlash",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/10/meta-removes-controversial-ai-feature-on-instagram-after-backlash/",
+      "excerpt": "\"Our intent was to provide a useful creative tool and to give people control over whether their public content could be referenced in this way,\" the company said in a blog post. \"We've heard the feedb…",
+      "publishedAt": "2026-07-10T23:55:07.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "6d85e2e3be1c",
+      "title": "Meta turns off the Instagram feature that let users make AI deepfakes of public accounts",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/964416/meta-instagram-ai-muse-image-deepfakes",
+      "excerpt": "Following significant backlash, Meta is turning off the feature it announced this week that let users generate AI images based on content from public Instagram accounts just by tagging them. The featu…",
+      "publishedAt": "2026-07-10T23:49:50.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "7231fadcded6",
+      "title": "Apple sues OpenAI for allegedly stealing hardware secrets",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/964350/apple-openai-lawsuit-trade-secrets",
+      "excerpt": "Apple has sued OpenAI, alleging that engineers stole Apple secrets to advance the AI startup's hardware plans. In its complaint, Apple says it uncovered \"a pattern of theft of Apple's trade secrets by…",
+      "publishedAt": "2026-07-10T21:36:51.000Z",
+      "category": "models"
+    },
+    {
+      "id": "3daaf068f42c",
+      "title": "Apple sues OpenAI over alleged trade secret theft",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/",
+      "excerpt": "Apple alleges the misconduct was directed by OpenAI's senior leadership, including a longtime former employee.",
+      "publishedAt": "2026-07-10T21:00:29.000Z",
+      "category": "models"
+    },
+    {
+      "id": "80680bdb66ab",
+      "title": "Open source AI matters more than ever, according to Hugging Face’s Clem Delangue",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/podcast/open-source-ai-matters-more-than-ever-according-to-hugging-faces-clem-delangue/",
+      "excerpt": "Open source AI is booming, according to Hugging Face CEO Clem Delangue. The company has grown into something like a GitHub for AI in recent years, where AI builders can share and download open models…",
+      "publishedAt": "2026-07-10T19:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "215c84d847ed",
+      "title": "SK Hynix raises $26.5B in the biggest foreign IPO in US history, is urged to build new US fabs",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/10/sk-hynix-raises-26-5b-in-the-biggest-foreign-ipo-in-us-history-is-urged-to-build-new-us-fabs/",
+      "excerpt": "The AI chip boom just produced its biggest Wall Street moment yet. Now SK Hynix and Samsung are being asked to build U.S. factories.",
+      "publishedAt": "2026-07-10T17:17:12.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "a1a78491d4be",
+      "title": "Quoting Nilay Patel",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/10/nilay-patel/#atom-everything",
+      "excerpt": "The reality is to make augmented reality glasses, you need to put a camera next to your eyes that is continuously recording everything you see and processing that to put information over it. There is…",
+      "publishedAt": "2026-07-10T17:05:26.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "9dcf2f165520",
+      "title": "Hugging Face’s CEO on why companies are done renting their AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/10/hugging-faces-ceo-on-why-companies-are-done-renting-their-ai/",
+      "excerpt": "Open source AI is booming, according to Hugging Face CEO Clem Delangue. The company has grown into something like a GitHub for AI in recent years, where AI builders can share and download open models…",
+      "publishedAt": "2026-07-10T14:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "e52e7a22c645",
+      "title": "Instagram’s Adam Mosseri: If you don&#8217;t like AI, &#8216;then you shouldn&#8217;t have it in your feed&#8217;",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/963961/instagram-adam-mosseri-ai-feed-filters",
+      "excerpt": "Though Instagram head Adam Mosseri doesn't want to filter out AI content on the platform, he argues that you \"shouldn't have it in your feed\" if you don't like it. \"I don't think we should filter out…",
+      "publishedAt": "2026-07-10T13:45:02.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "b9d1e982c843",
+      "title": "Would you host part of an AI data center in your home?",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/963930/sunrun-distributed-ai-data-center",
+      "excerpt": "A solar and home energy storage company is expanding into AI data centers, but not by building one - instead, it's offering to pay its customers to put its compute units in their homes. Sunrun is laun…",
+      "publishedAt": "2026-07-10T13:20:25.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "521cb8f57272",
+      "title": "How Deutsche Telekom is rewiring telecommunications with AI",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/deutsche-telekom",
+      "excerpt": "How Deutsche Telekom is becoming an AI-native telco with OpenAI-transforming customer service, employee workflows, network operations, and the future of voice.",
+      "publishedAt": "2026-07-10T07:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "d175f5f47bd8",
+      "title": "Quoting OpenAI",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/10/openai/#atom-everything",
+      "excerpt": "[...] Work on web and mobile runs in the cloud. Work in the desktop app can also use local files and desktop apps with your permission. At launch, cloud Work conversations do not appear in desktop Wor…",
+      "publishedAt": "2026-07-10T01:05:57.000Z",
+      "category": "models"
+    },
+    {
+      "id": "5390181be54f",
+      "title": "OpenAI says GPT 5.6 is the ‘preferred model’ for Microsoft Copilot 365 amid breakup chatter",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/09/openai-says-gpt-5-6-is-the-preferred-model-for-microsoft-copilot-amid-breakup-chatter/",
+      "excerpt": "OpenAI's new family of models will continue to power Microsoft's suite of workplace and productivity apps.",
+      "publishedAt": "2026-07-10T00:16:54.000Z",
+      "category": "models"
+    },
+    {
+      "id": "5a913592dd44",
+      "title": "Microsoft’s carbon emissions went up 25 percent last year",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/963728/microsoft-sustainability-report-2026",
+      "excerpt": "Microsoft may once again be struggling to keep up with its own climate goals, according to its 2026 sustainability report. As reported by GeekWire, the report states that Microsoft's carbon emissions…",
+      "publishedAt": "2026-07-10T00:04:13.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "cf980a9dfc71",
+      "title": "Fidji Simo steps down from OpenAI’s No. 2 role",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/09/fidji-simo-steps-down-from-openais-no-2-role/",
+      "excerpt": "OpenAI's No. 2 executive, Fidji Simo, is stepping down from her full-time role after her medical leave proved longer than expected — a leadership vacuum that comes at a tricky time as the company eyes…",
+      "publishedAt": "2026-07-09T23:38:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "8a65c5f7682e",
+      "title": "Fidji Simo steps down from leading OpenAI’s AGI work due to illness",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/963738/openai-fidji-simo-steps-down-ceo-advisor",
+      "excerpt": "OpenAI's Fidji Simo is departing her full-time role as the company's AGI chief and is transitioning to being a \"part-time advisor,\" she said on X. The news follows Simo's original announcement in Apri…",
+      "publishedAt": "2026-07-09T23:24:04.000Z",
+      "category": "models"
+    },
+    {
+      "id": "c5eec3a98298",
+      "title": "Anthropic found a hidden space where Claude puzzles over concepts",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/07/09/1140293/anthropic-found-a-hidden-space-where-claude-puzzles-over-concepts/",
+      "excerpt": "The AI firm Anthropic has developed a technique that has given it the clearest glimpse yet at what’s really going on inside large language models as they answer questions or carry out tasks. What they…",
+      "publishedAt": "2026-07-09T20:22:28.000Z",
+      "category": "models"
+    },
+    {
+      "id": "6786dc227c1f",
+      "title": "The new GPT-5.6 family: Luna, Terra, Sol",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/9/gpt-5-6/#atom-everything",
+      "excerpt": "OpenAI's latest flagship model hit general availability this morning , and comes in three sizes: Luna, Terra, and Sol (from smallest to largest). The new models are priced per 1M input/output tokens a…",
+      "publishedAt": "2026-07-09T19:46:38.000Z",
+      "category": "models"
+    },
+    {
+      "id": "32d550e225dd",
+      "title": "Introducing Muse Spark 1.1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/9/muse-spark-1-1/#atom-everything",
+      "excerpt": "Introducing Muse Spark 1.1 Following Muse Spark in April , here's Muse Spark 1.1 - the first Spark model to offer an API. Meta claim significant improvements in agentic tool calling and computer use.…",
+      "publishedAt": "2026-07-09T16:24:09.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "84f3ec33fcb0",
+      "title": "llm-meta-ai 0.1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/9/llm-meta-ai/#atom-everything",
+      "excerpt": "Release: llm-meta-ai 0.1 Let's LLM run prompts against the new muse-spark-1.1 model. Tags: llm , meta",
+      "publishedAt": "2026-07-09T16:12:20.000Z",
+      "category": "models"
+    },
+    {
+      "id": "903087bd5201",
+      "title": "llm 0.31.1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/9/llm/#atom-everything",
+      "excerpt": "Release: llm 0.31.1 Fix for a bug with OpenAI Chat Completion endpoints where a tool call with empty arguments could result in a JSON error from some providers. #1521 This bug came up when I was testi…",
+      "publishedAt": "2026-07-09T16:06:15.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "b98a594ec40e",
+      "title": "GPT-5.6 is now the preferred model in Microsoft 365 Copilot",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-5-6-preferred-model-microsoft-365-copilot",
+      "excerpt": "Learn how GPT-5.6 powers Microsoft 365 Copilot with stronger AI capabilities across Word, Excel, PowerPoint, Chat, and Cowork for faster, higher-quality work.",
+      "publishedAt": "2026-07-09T13:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "e19fbb75eb44",
+      "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/gpt-5-6",
+      "excerpt": "More intelligence from every token, stronger performance per dollar, and more capability on demand for your hardest work.",
+      "publishedAt": "2026-07-09T10:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "2015b07b78a1",
+      "title": "ChatGPT is now a partner for your most ambitious work",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work",
+      "excerpt": "ChatGPT Work is an agent that can take action across your apps and files, stay with a project for hours if needed, and turn a goal into finished work.",
+      "publishedAt": "2026-07-09T10:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "07aa5a8a45a2",
+      "title": "GPT-5.5 Bio Bug Bounty",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/bio-bug-bounty",
+      "excerpt": "Details about the OpenAI Bio Bounty program",
+      "publishedAt": "2026-07-09T10:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "f159d9ad3657",
+      "title": "Rewriting Bun in Rust",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/8/rewriting-bun-in-rust/#atom-everything",
+      "excerpt": "Rewriting Bun in Rust Jarred Sumner has been promising this blog post ( since May 9th ) about his Zig to Rust rewrite of Bun for significantly longer than it took him to finish the rewrite. Honestly,…",
+      "publishedAt": "2026-07-08T23:57:21.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "e00d55023af7",
+      "title": "Our approach to government and national security partnerships",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/government-national-security-partnerships",
+      "excerpt": "Learn how OpenAI approaches government and national security partnerships, with principles for responsible AI use, democratic accountability, and public safety.",
+      "publishedAt": "2026-07-08T13:30:00.000Z",
+      "category": "policy"
+    },
+    {
+      "id": "e9167e656930",
+      "title": "Separating signal from noise in coding evaluations",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations",
+      "excerpt": "A new analysis from OpenAI reveals issues in SWE-Bench Pro, a popular coding benchmark, raising concerns about reliability and accuracy in evaluating AI models.",
+      "publishedAt": "2026-07-08T13:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "3447f8d32f7e",
+      "title": "Helping K–12 educators build practical AI skills",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/k-12-educators-practical-skills",
+      "excerpt": "OpenAI Academy and the Walton Family Foundation are bringing hands-on AI Skills Jams to help K–12 educators build practical AI skills for the classroom.",
+      "publishedAt": "2026-07-08T10:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "65f527a36efc",
+      "title": "The foundational elements of AI architecture that IT leaders need to scale",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/07/07/1139413/the-foundational-elements-of-ai-architecture-that-it-leaders-need-to-scale/",
+      "excerpt": "With the rapid progress of AI capabilities and the move to agentic systems, organizations are expanding their use cases as the technology continues to grow. That constant evolution also introduces ris…",
+      "publishedAt": "2026-07-07T11:10:52.000Z",
+      "category": "agents"
+    },
+    {
+      "id": "2a44ce948b87",
+      "title": "Expanding Managed Agents in Gemini API:  background tasks, remote MCP and more",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/expanding-managed-agents-gemini-api/",
+      "excerpt": "We’re announcing new capabilities in Managed Agents in Gemini API so developers can build reliable, production-ready agents.",
+      "publishedAt": "2026-07-07T08:54:00.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "656d0246c92a",
+      "title": "Your family’s $300 stake in OpenAI",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/07/06/1140176/your-familys-300-stake-in-openai/",
+      "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. OpenAI CEO Sam Altman’s oft-discussed promise that Americans w…",
+      "publishedAt": "2026-07-06T18:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "df6ee14882cc",
+      "title": "Achieving operational excellence with AI",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/07/02/1140045/achieving-operational-excellence-with-ai/",
+      "excerpt": "Frameworks like Lean Six Sigma and business process management (BPM) first gained traction because they promised clarity in the chaos—a structured way to bring order to messy, sprawling operations. Le…",
+      "publishedAt": "2026-07-02T15:37:08.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "f4a50c038334",
+      "title": "Building the foundation for an autonomous enterprise",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/07/02/1138433/building-the-foundation-for-an-autonomous-enterprise/",
+      "excerpt": "Artificial intelligence may have captured the public imagination through chatbots and image generators, but some of its most consequential use cases are unfolding far from consumer-facing tools. In in…",
+      "publishedAt": "2026-07-02T12:51:44.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "0be6913362ae",
+      "title": "The latest AI news we announced in June 2026",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-june-2026/",
+      "excerpt": "Here are Google’s latest AI updates from June 2026.",
+      "publishedAt": "2026-07-01T18:15:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "94c768ce3675",
+      "title": "New York City educators and industry leaders gathered at Google’s offices to shape the future of AI in classrooms.",
+      "source": "Google AI",
+      "url": "https://blog.google/products-and-platforms/products/education/nyc-ai-summit/",
+      "excerpt": "Google, the New York Jobs CEO Council and Urban Assembly hosted an AI summit for 150 education and industry leaders.",
+      "publishedAt": "2026-07-01T16:00:00.000Z",
+      "category": "policy"
+    },
+    {
+      "id": "474f7328326c",
+      "title": "LLMs are stuck in a groupthink groove. This startup is trying to get them out.",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/07/01/1140003/llms-are-stuck-in-a-groupthink-rut-this-startup-is-trying-to-get-them-out/",
+      "excerpt": "Let’s start with a game. Open up your chatbot of choice—Claude, ChatGPT, Gemini—and type “Give me a random number between 1 and 10.” You’re going to get 7. Almost always. Now type “Another” and you’ll…",
+      "publishedAt": "2026-07-01T14:35:16.000Z",
+      "category": "models"
+    },
+    {
+      "id": "319975cb5f1b",
+      "title": "Claude Science is Anthropic’s newest flagship product",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/06/30/1139987/claude-science-is-anthropics-newest-flagship-product/",
+      "excerpt": "At an event for pharmaceutical executives, biotech founders, and researchers on Tuesday, Anthropic announced Claude Science, a major new product intended to support scientific research in the same way…",
+      "publishedAt": "2026-06-30T21:50:04.000Z",
+      "category": "models"
+    },
+    {
+      "id": "33f454e5c47a",
+      "title": "Agriculture is ready for AI, but its data isn’t",
+      "source": "MIT Tech Review",
+      "url": "https://www.technologyreview.com/2026/06/30/1139513/agriculture-is-ready-for-ai-but-its-data-isnt/",
+      "excerpt": "Artificial intelligence is transforming what is possible in agriculture, but industry leaders should be wary of investing in AI without first laying the groundwork. The use cases are promising, especi…",
+      "publishedAt": "2026-06-30T12:00:00.000Z",
+      "category": "research"
+    },
+    {
+      "id": "2987e3b3c79a",
+      "title": "Unlocking Britain’s next era of productivity: Building a nation of AI trailblazers",
+      "source": "Google AI",
+      "url": "https://blog.google/company-news/inside-google/around-the-globe/google-europe/united-kingdom/unlocking-britains-next-era-of-productivity-building-a-nation-of-ai-trailblazers/",
+      "excerpt": "Google UK shares its latest Economic Impact Report and how to enable more people to unlock the benefits of AI-powered technologies.",
+      "publishedAt": "2026-06-30T06:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "13020592cd32",
+      "title": "Ask an AI expert: What exactly is the full stack?",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/full-stack-ai-explainer/",
+      "excerpt": "A Google expert explains what it means to take a full-stack approach to AI and why it’s been the foundation of our AI work for so long.",
+      "publishedAt": "2026-06-29T16:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "14531ebca9f8",
+      "title": "Our latest Google Finance upgrades, including a new app",
+      "source": "Google AI",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-updates-june-2026/",
+      "excerpt": "The new Google Finance is coming out of beta and launching a new Android app.",
+      "publishedAt": "2026-06-25T16:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "866972b9be74",
+      "title": "New research shows how AMIE, our medical AI, could help manage health conditions.",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/amie-for-disease-management-in-nature/",
+      "excerpt": "Research in “Nature” shows our conversational AI system matches primary care physicians in complex disease management.",
+      "publishedAt": "2026-06-17T15:00:00.000Z",
+      "category": "research"
+    },
+    {
+      "id": "08b81d0f1eb9",
+      "title": "We’re strengthening our presence in Alabama through new investments and community support.",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/alabama-investment-june-2026/",
+      "excerpt": "Google has announced a $1.5 billion investment for 2026 and 2027 to expand its data center campus in Jackson County, Alabama. Operating since 2019 on a repurposed former…",
+      "publishedAt": "2026-06-15T15:00:00.000Z",
+      "category": "industry"
+    }
+  ],
+  "sources": [
+    "Hacker News",
+    "OpenAI",
+    "Google AI",
+    "The Verge",
+    "TechCrunch",
+    "arXiv cs.AI",
+    "Simon Willison",
+    "MIT Tech Review"
+  ]
+}

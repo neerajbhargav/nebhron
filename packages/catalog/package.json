@@ -1,0 +1,13 @@
+{
+  "name": "@nebhron/catalog",
+  "version": "0.1.0",
+  "description": "Nebhron marketplace catalog — bundles, skills, and MCP metadata",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0"
+  }
+}

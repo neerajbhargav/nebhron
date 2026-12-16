@@ -1,0 +1,25 @@
+{
+  "name": "nebhron",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nebhron — Harness. Agent skills & bundle marketplace.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=@nebhron/web",
+    "dev:mcp": "npm run dev --workspace=@nebhron/mcp",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "nebhron": "node packages/cli/bin/nebhron.js",
+    "fetch-updates": "node scripts/fetch-ai-updates.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "rss-parser": "^3.13.0"
+  }
+}

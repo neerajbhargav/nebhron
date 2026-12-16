@@ -1,0 +1,26 @@
+{
+  "id": "workspace-stack",
+  "name": "Workspace Stack",
+  "description": "Personal workspace harness — Obsidian vault skills, file-based planning, Notion MCP, and the MCP reference servers.",
+  "bundle": "workspace-stack",
+  "publisher": "nebhron",
+  "tags": ["workspace", "productivity", "notes", "planning"],
+  "agents": ["cursor", "claude", "codex"],
+  "featured": false,
+  "installCommand": "npx nebhron install workspace-stack --apply -y",
+  "mcpSnippet": {
+    "nebhron": {
+      "command": "npx",
+      "args": ["-y", "@nebhron/mcp"]
+    },
+    "notion": {
+      "url": "https://mcp.notion.com/mcp"
+    }
+  },
+  "resources": [
+    "obsidian-skills",
+    "planning-with-files",
+    "notion-mcp",
+    "mcp-servers"
+  ]
+}

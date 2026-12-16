@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nebhron.dev/schemas/nebhron.resource.schema.json",
+  "title": "Nebhron Resource Manifest",
+  "description": "Schema for nebhron.yaml — a single marketplace resource",
+  "type": "object",
+  "required": ["schema", "name", "version", "type", "description"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "nebhron.resource/v1"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*[a-z0-9]$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(-[a-zA-Z0-9.]+)?$"
+    },
+    "type": {
+      "type": "string",
+      "enum": ["skill", "mcp", "hook", "subagent", "rule", "bundle"]
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 500
+    },
+    "publisher": {
+      "type": "string"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "install": {
+      "type": "object",
+      "properties": {
+        "npm": { "type": "string", "description": "npx skills add command or npm package" },
+        "mcp": { "type": "string", "description": "MCP server registry name" },
+        "git": { "type": "string", "description": "Git repo URL" },
+        "path": { "type": "string", "description": "Relative path within repo" }
+      }
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["cursor", "claude", "codex", "windsurf", "copilot"]
+      }
+    }
+  }
+}

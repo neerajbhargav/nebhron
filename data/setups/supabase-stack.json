@@ -1,0 +1,26 @@
+{
+  "id": "supabase-stack",
+  "name": "Supabase Stack",
+  "description": "Full Supabase development harness — Postgres best practices, agent skills, and the official Supabase MCP for schema and query work.",
+  "bundle": "supabase-stack",
+  "publisher": "nebhron",
+  "tags": ["supabase", "postgres", "database", "mcp"],
+  "agents": ["cursor", "claude", "codex"],
+  "featured": true,
+  "installCommand": "npx nebhron install supabase-stack --apply -y",
+  "mcpSnippet": {
+    "nebhron": {
+      "command": "npx",
+      "args": ["-y", "@nebhron/mcp"]
+    },
+    "supabase": {
+      "command": "npx",
+      "args": ["-y", "@supabase/mcp-server-supabase"]
+    }
+  },
+  "resources": [
+    "supabase-postgres",
+    "supabase-agent-skills",
+    "supabase-mcp"
+  ]
+}

@@ -1,0 +1,1340 @@
+{
+  "categories": [
+    {
+      "id": "web",
+      "name": "Web Development",
+      "count": 4
+    },
+    {
+      "id": "database",
+      "name": "Database",
+      "count": 3
+    },
+    {
+      "id": "devops",
+      "name": "DevOps & Deploy",
+      "count": 4
+    },
+    {
+      "id": "ai",
+      "name": "AI & Agents",
+      "count": 18
+    },
+    {
+      "id": "testing",
+      "name": "Testing & QA",
+      "count": 3
+    },
+    {
+      "id": "design",
+      "name": "Design & UX",
+      "count": 1
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "count": 5
+    },
+    {
+      "id": "marketing",
+      "name": "Marketing & Growth",
+      "count": 4
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "count": 2
+    },
+    {
+      "id": "workspace",
+      "name": "Workspace & Productivity",
+      "count": 2
+    }
+  ],
+  "resources": [
+    {
+      "slug": "nextjs-app-router",
+      "name": "Next.js App Router",
+      "type": "skill",
+      "description": "Patterns and conventions for Next.js 15 App Router \u2014 routing, server components, caching, and data fetching.",
+      "publisher": "vercel-labs",
+      "version": "1.0.0",
+      "tags": [
+        "nextjs",
+        "react",
+        "web",
+        "app-router"
+      ],
+      "category": "web",
+      "stars": 28951,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add vercel-labs/agent-skills/nextjs"
+      },
+      "links": {
+        "github": "https://github.com/vercel-labs/agent-skills"
+      }
+    },
+    {
+      "slug": "react-best-practices",
+      "name": "React Best Practices",
+      "type": "skill",
+      "description": "Performance and composition patterns for React 19 \u2014 hooks, memoization, and server/client boundaries.",
+      "publisher": "vercel-labs",
+      "version": "1.0.0",
+      "tags": [
+        "react",
+        "web",
+        "performance"
+      ],
+      "category": "web",
+      "stars": 28951,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add vercel-labs/agent-skills/react"
+      },
+      "links": {
+        "github": "https://github.com/vercel-labs/agent-skills"
+      }
+    },
+    {
+      "slug": "vercel-ai-sdk",
+      "name": "Vercel AI SDK",
+      "type": "skill",
+      "description": "Build AI-powered apps with the Vercel AI SDK \u2014 streaming, tools, agents, and provider routing.",
+      "publisher": "vercel-labs",
+      "version": "1.0.0",
+      "tags": [
+        "ai",
+        "vercel",
+        "streaming",
+        "agents"
+      ],
+      "category": "ai",
+      "stars": 28951,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add vercel-labs/agent-skills/ai-sdk"
+      },
+      "links": {
+        "github": "https://github.com/vercel-labs/agent-skills"
+      }
+    },
+    {
+      "slug": "supabase-postgres",
+      "name": "Supabase Postgres Best Practices",
+      "type": "skill",
+      "description": "Query optimization, indexing, RLS, and schema patterns for Supabase Postgres projects.",
+      "publisher": "supabase",
+      "version": "1.0.0",
+      "tags": [
+        "supabase",
+        "postgres",
+        "database"
+      ],
+      "category": "database",
+      "stars": 2330,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add supabase/agent-skills/postgres"
+      },
+      "links": {
+        "github": "https://github.com/supabase/agent-skills"
+      }
+    },
+    {
+      "slug": "supabase-agent-skills",
+      "name": "Supabase Agent Skills",
+      "type": "skill",
+      "description": "Full Supabase agent skill pack \u2014 auth, storage, edge functions, and realtime patterns.",
+      "publisher": "supabase",
+      "version": "1.0.0",
+      "tags": [
+        "supabase",
+        "database",
+        "auth"
+      ],
+      "category": "database",
+      "stars": 2330,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude"
+      ],
+      "install": {
+        "command": "npx skills add supabase/agent-skills"
+      },
+      "links": {
+        "github": "https://github.com/supabase/agent-skills"
+      }
+    },
+    {
+      "slug": "karpathy-guidelines",
+      "name": "Karpathy Agent Guidelines",
+      "type": "skill",
+      "description": "Behavioral guidelines to reduce common LLM coding mistakes \u2014 from Andrej Karpathy's skill pack.",
+      "publisher": "multica-ai",
+      "version": "1.0.0",
+      "tags": [
+        "agents",
+        "coding",
+        "guidelines"
+      ],
+      "category": "ai",
+      "stars": 190941,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add multica-ai/andrej-karpathy-skills"
+      },
+      "links": {
+        "github": "https://github.com/multica-ai/andrej-karpathy-skills"
+      }
+    },
+    {
+      "slug": "anthropic-skills-examples",
+      "name": "Anthropic Skills Examples",
+      "type": "skill",
+      "description": "Reference skill implementations from Anthropic \u2014 document processing, analysis, and creative workflows.",
+      "publisher": "anthropics",
+      "version": "1.0.0",
+      "tags": [
+        "anthropic",
+        "skills",
+        "examples"
+      ],
+      "category": "ai",
+      "stars": 160368,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude"
+      ],
+      "install": {
+        "command": "npx skills add anthropics/skills/examples"
+      },
+      "links": {
+        "github": "https://github.com/anthropics/skills"
+      }
+    },
+    {
+      "slug": "playwright-testing",
+      "name": "Playwright E2E Testing",
+      "type": "skill",
+      "description": "End-to-end testing patterns with Playwright \u2014 selectors, fixtures, and CI integration.",
+      "publisher": "vercel-labs",
+      "version": "1.0.0",
+      "tags": [
+        "testing",
+        "playwright",
+        "e2e"
+      ],
+      "category": "testing",
+      "stars": 28951,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add vercel-labs/agent-skills/playwright"
+      },
+      "links": {
+        "github": "https://github.com/vercel-labs/agent-skills"
+      }
+    },
+    {
+      "slug": "vercel-deploy",
+      "name": "Vercel Deployments MCP",
+      "type": "mcp",
+      "description": "MCP server for Vercel \u2014 preview URLs, build logs, env vars, and production promotions.",
+      "publisher": "vercel",
+      "version": "0.5.0",
+      "tags": [
+        "vercel",
+        "deploy",
+        "ci",
+        "devops"
+      ],
+      "category": "devops",
+      "stars": 0,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "vercel",
+        "hint": "Add to .cursor/mcp.json: { \"vercel\": { \"url\": \"https://mcp.vercel.com\" } }"
+      },
+      "links": {
+        "homepage": "https://mcp.vercel.com"
+      }
+    },
+    {
+      "slug": "supabase-mcp",
+      "name": "Supabase MCP",
+      "type": "mcp",
+      "description": "Official Supabase MCP \u2014 query tables, run migrations, manage edge functions from your agent.",
+      "publisher": "supabase",
+      "version": "0.1.4",
+      "tags": [
+        "supabase",
+        "database",
+        "mcp"
+      ],
+      "category": "database",
+      "stars": 2800,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude"
+      ],
+      "install": {
+        "mcp": "supabase",
+        "hint": "npx -y @supabase/mcp-server-supabase \u2014 add to .cursor/mcp.json"
+      },
+      "links": {
+        "github": "https://github.com/supabase/mcp"
+      }
+    },
+    {
+      "slug": "github-mcp",
+      "name": "GitHub MCP",
+      "type": "mcp",
+      "description": "GitHub MCP server \u2014 issues, PRs, code search, and repository management from your agent.",
+      "publisher": "github",
+      "version": "0.3.0",
+      "tags": [
+        "github",
+        "git",
+        "devops"
+      ],
+      "category": "devops",
+      "stars": 31370,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "github",
+        "hint": "Official server: github/github-mcp-server \u2014 remote https://api.githubcopilot.com/mcp/ or run the go binary locally"
+      },
+      "links": {
+        "github": "https://github.com/github/github-mcp-server"
+      }
+    },
+    {
+      "slug": "notion-mcp",
+      "name": "Notion MCP",
+      "type": "mcp",
+      "description": "Notion workspace MCP \u2014 search pages, query databases, and create content from your agent.",
+      "publisher": "notion",
+      "version": "0.2.0",
+      "tags": [
+        "notion",
+        "docs",
+        "productivity"
+      ],
+      "category": "ai",
+      "stars": 4512,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude"
+      ],
+      "install": {
+        "mcp": "notion",
+        "hint": "Add Notion MCP via the official Notion integrations marketplace"
+      },
+      "links": {
+        "github": "https://github.com/makenotion/notion-mcp-server"
+      }
+    },
+    {
+      "slug": "context7-mcp",
+      "name": "Context7 Docs MCP",
+      "type": "mcp",
+      "description": "Up-to-date library documentation injected into agent context \u2014 no more stale training data.",
+      "publisher": "context7",
+      "version": "1.0.0",
+      "tags": [
+        "docs",
+        "context",
+        "libraries"
+      ],
+      "category": "ai",
+      "stars": 58944,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "context7",
+        "hint": "Add context7 MCP: npx -y @upstash/context7-mcp"
+      },
+      "links": {
+        "github": "https://github.com/upstash/context7"
+      }
+    },
+    {
+      "slug": "nebhron-mcp",
+      "name": "Nebhron Marketplace MCP",
+      "type": "mcp",
+      "description": "Search and install Nebhron bundles from inside your agent \u2014 the marketplace as infrastructure.",
+      "publisher": "nebhron",
+      "version": "0.1.0",
+      "tags": [
+        "nebhron",
+        "marketplace",
+        "bundles"
+      ],
+      "category": "ai",
+      "stars": 0,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "nebhron",
+        "hint": "npx -y @nebhron/mcp \u2014 see docs/MCP_SETUP.md"
+      }
+    },
+    {
+      "slug": "nextjs-cursor-rules",
+      "name": "Next.js Cursor Rules",
+      "type": "rule",
+      "description": "Cursor rules for Next.js 15 projects \u2014 App Router conventions, caching, and server component patterns.",
+      "publisher": "vercel-labs",
+      "version": "1.0.0",
+      "tags": [
+        "nextjs",
+        "cursor",
+        "rules"
+      ],
+      "category": "web",
+      "stars": 28951,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor"
+      ],
+      "install": {
+        "command": "npx skills add vercel-labs/agent-skills/nextjs-rules"
+      },
+      "links": {
+        "github": "https://github.com/vercel-labs/agent-skills"
+      }
+    },
+    {
+      "slug": "vitest-testing",
+      "name": "Vitest Unit Testing",
+      "type": "skill",
+      "description": "Unit and component testing with Vitest \u2014 mocks, snapshots, and coverage for modern JS stacks.",
+      "publisher": "vercel-labs",
+      "version": "1.0.0",
+      "tags": [
+        "testing",
+        "vitest",
+        "unit"
+      ],
+      "category": "testing",
+      "stars": 28951,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add vercel-labs/agent-skills/vitest"
+      },
+      "links": {
+        "github": "https://github.com/vercel-labs/agent-skills"
+      }
+    },
+    {
+      "slug": "deployment-expert",
+      "name": "Deployment Expert",
+      "type": "skill",
+      "description": "Vercel deployment strategies, CI/CD pipelines, preview URLs, env vars, and rollback patterns.",
+      "publisher": "vercel-labs",
+      "version": "1.0.0",
+      "tags": [
+        "deploy",
+        "vercel",
+        "ci",
+        "devops"
+      ],
+      "category": "devops",
+      "stars": 28951,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude"
+      ],
+      "install": {
+        "command": "npx skills add vercel-labs/agent-skills/deployments-cicd"
+      },
+      "links": {
+        "github": "https://github.com/vercel-labs/agent-skills"
+      }
+    },
+    {
+      "slug": "academic-research-skills",
+      "name": "Academic Research Skills",
+      "type": "skill",
+      "description": "Academic research skills for Claude Code \u2014 research, write, review, revise, finalize workflow.",
+      "publisher": "Imbad0202",
+      "version": "1.0.0",
+      "tags": [
+        "research",
+        "academic",
+        "writing"
+      ],
+      "category": "research",
+      "stars": 37360,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add Imbad0202/academic-research-skills"
+      },
+      "links": {
+        "github": "https://github.com/Imbad0202/academic-research-skills"
+      }
+    },
+    {
+      "slug": "ai-research-skills",
+      "name": "AI Research Skills",
+      "type": "skill",
+      "description": "Comprehensive open-source library of AI research and engineering skills for any AI model.",
+      "publisher": "Orchestra-Research",
+      "version": "1.0.0",
+      "tags": [
+        "research",
+        "ai",
+        "engineering"
+      ],
+      "category": "research",
+      "stars": 10613,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add Orchestra-Research/AI-Research-SKILLs"
+      },
+      "links": {
+        "github": "https://github.com/Orchestra-Research/AI-Research-SKILLs"
+      }
+    },
+    {
+      "slug": "architecture-diagram-generator",
+      "name": "Architecture Diagram Generator",
+      "type": "skill",
+      "description": "Generate dark-themed system architecture diagrams as standalone HTML/SVG files.",
+      "publisher": "Cocoon-AI",
+      "version": "1.0.0",
+      "tags": [
+        "diagrams",
+        "architecture",
+        "design"
+      ],
+      "category": "design",
+      "stars": 6405,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add Cocoon-AI/architecture-diagram-generator"
+      },
+      "links": {
+        "github": "https://github.com/Cocoon-AI/architecture-diagram-generator"
+      }
+    },
+    {
+      "slug": "caveman",
+      "name": "Caveman",
+      "type": "skill",
+      "description": "Why use many token when few token do trick \u2014 cuts roughly 65% of tokens from agent output.",
+      "publisher": "JuliusBrussee",
+      "version": "1.0.0",
+      "tags": [
+        "tokens",
+        "efficiency",
+        "prompting"
+      ],
+      "category": "ai",
+      "stars": 88174,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add JuliusBrussee/caveman"
+      },
+      "links": {
+        "github": "https://github.com/JuliusBrussee/caveman"
+      }
+    },
+    {
+      "slug": "claude-ads",
+      "name": "Claude Ads",
+      "type": "skill",
+      "description": "Paid advertising audit and optimization skill with 250+ checks across ad platforms.",
+      "publisher": "AgriciDaniel",
+      "version": "1.0.0",
+      "tags": [
+        "ads",
+        "marketing",
+        "audit"
+      ],
+      "category": "marketing",
+      "stars": 6883,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add AgriciDaniel/claude-ads"
+      },
+      "links": {
+        "github": "https://github.com/AgriciDaniel/claude-ads"
+      }
+    },
+    {
+      "slug": "claude-seo",
+      "name": "Claude SEO",
+      "type": "skill",
+      "description": "Universal SEO skill \u2014 25 sub-skills and 18 sub-agents covering technical SEO.",
+      "publisher": "AgriciDaniel",
+      "version": "1.0.0",
+      "tags": [
+        "seo",
+        "marketing",
+        "audit"
+      ],
+      "category": "marketing",
+      "stars": 11075,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add AgriciDaniel/claude-seo"
+      },
+      "links": {
+        "github": "https://github.com/AgriciDaniel/claude-seo"
+      }
+    },
+    {
+      "slug": "claude-skills-jeffallan",
+      "name": "Full-Stack Developer Skills",
+      "type": "skill",
+      "description": "66 specialized skills for full-stack developers \u2014 frontend, backend, and infra patterns.",
+      "publisher": "Jeffallan",
+      "version": "1.0.0",
+      "tags": [
+        "fullstack",
+        "web",
+        "skills-pack"
+      ],
+      "category": "web",
+      "stars": 10536,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add Jeffallan/claude-skills"
+      },
+      "links": {
+        "github": "https://github.com/Jeffallan/claude-skills"
+      }
+    },
+    {
+      "slug": "claude-skills-collection",
+      "name": "Claude Skills Collection",
+      "type": "skill",
+      "description": "345 Claude Code skills, agent skills, and plugins \u2014 30+ agents and 70+ commands.",
+      "publisher": "alirezarezvani",
+      "version": "1.0.0",
+      "tags": [
+        "skills-pack",
+        "agents",
+        "plugins"
+      ],
+      "category": "ai",
+      "stars": 22227,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add alirezarezvani/claude-skills"
+      },
+      "links": {
+        "github": "https://github.com/alirezarezvani/claude-skills"
+      }
+    },
+    {
+      "slug": "ecc",
+      "name": "ECC",
+      "type": "skill",
+      "description": "Agent harness performance optimization system \u2014 skills, instincts, memory, and security.",
+      "publisher": "affaan-m",
+      "version": "1.0.0",
+      "tags": [
+        "performance",
+        "memory",
+        "security",
+        "harness"
+      ],
+      "category": "ai",
+      "stars": 228626,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add affaan-m/ECC"
+      },
+      "links": {
+        "github": "https://github.com/affaan-m/ECC"
+      }
+    },
+    {
+      "slug": "graphify",
+      "name": "Graphify",
+      "type": "skill",
+      "description": "AI coding assistant skill for Claude Code, Codex, OpenCode, Cursor, and Gemini CLI.",
+      "publisher": "Graphify-Labs",
+      "version": "1.0.0",
+      "tags": [
+        "coding",
+        "assistant",
+        "multi-runtime"
+      ],
+      "category": "ai",
+      "stars": 82460,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add Graphify-Labs/graphify"
+      },
+      "links": {
+        "github": "https://github.com/Graphify-Labs/graphify"
+      }
+    },
+    {
+      "slug": "humanizer-writing",
+      "name": "Humanizer",
+      "type": "skill",
+      "description": "Removes signs of AI-generated writing from text \u2014 tone, cadence, and phrasing cleanup.",
+      "publisher": "blader",
+      "version": "1.0.0",
+      "tags": [
+        "writing",
+        "copywriting",
+        "editing"
+      ],
+      "category": "marketing",
+      "stars": 28753,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add blader/humanizer"
+      },
+      "links": {
+        "github": "https://github.com/blader/humanizer"
+      }
+    },
+    {
+      "slug": "last30days-research",
+      "name": "Last 30 Days Research",
+      "type": "skill",
+      "description": "Researches any topic across Reddit, X, YouTube, HN, and Polymarket over the last 30 days.",
+      "publisher": "mvanhorn",
+      "version": "1.0.0",
+      "tags": [
+        "research",
+        "trends",
+        "social"
+      ],
+      "category": "research",
+      "stars": 51597,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add mvanhorn/last30days-skill"
+      },
+      "links": {
+        "github": "https://github.com/mvanhorn/last30days-skill"
+      }
+    },
+    {
+      "slug": "marketingskills-corey",
+      "name": "Marketing Skills",
+      "type": "skill",
+      "description": "Marketing skills for AI agents \u2014 CRO, copywriting, SEO, analytics, and growth.",
+      "publisher": "coreyhaines31",
+      "version": "1.0.0",
+      "tags": [
+        "marketing",
+        "cro",
+        "growth",
+        "seo"
+      ],
+      "category": "marketing",
+      "stars": 37689,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add coreyhaines31/marketingskills"
+      },
+      "links": {
+        "github": "https://github.com/coreyhaines31/marketingskills"
+      }
+    },
+    {
+      "slug": "obsidian-skills",
+      "name": "Obsidian Skills",
+      "type": "skill",
+      "description": "Agent skills for Obsidian \u2014 CLI workflows and open formats for your vault.",
+      "publisher": "kepano",
+      "version": "1.0.0",
+      "tags": [
+        "obsidian",
+        "notes",
+        "productivity"
+      ],
+      "category": "workspace",
+      "stars": 40957,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add kepano/obsidian-skills"
+      },
+      "links": {
+        "github": "https://github.com/kepano/obsidian-skills"
+      }
+    },
+    {
+      "slug": "planning-with-files",
+      "name": "Planning With Files",
+      "type": "skill",
+      "description": "Persistent file-based planning for AI coding agents \u2014 crash-safe task state.",
+      "publisher": "OthmanAdi",
+      "version": "1.0.0",
+      "tags": [
+        "planning",
+        "agents",
+        "workflow"
+      ],
+      "category": "workspace",
+      "stars": 25206,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add OthmanAdi/planning-with-files"
+      },
+      "links": {
+        "github": "https://github.com/OthmanAdi/planning-with-files"
+      }
+    },
+    {
+      "slug": "scientific-agent-skills",
+      "name": "Scientific Agent Skills",
+      "type": "skill",
+      "description": "Turn any AI agent into an AI scientist \u2014 the #1 skills library for science.",
+      "publisher": "K-Dense-AI",
+      "version": "1.0.0",
+      "tags": [
+        "science",
+        "research",
+        "agents"
+      ],
+      "category": "research",
+      "stars": 30700,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add K-Dense-AI/scientific-agent-skills"
+      },
+      "links": {
+        "github": "https://github.com/K-Dense-AI/scientific-agent-skills"
+      }
+    },
+    {
+      "slug": "skill-seekers",
+      "name": "Skill Seekers",
+      "type": "skill",
+      "description": "Convert docs sites, GitHub repos, and PDFs into Claude skills.",
+      "publisher": "yusufkaraaslan",
+      "version": "1.0.0",
+      "tags": [
+        "skills",
+        "docs",
+        "conversion"
+      ],
+      "category": "ai",
+      "stars": 14431,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add yusufkaraaslan/Skill_Seekers"
+      },
+      "links": {
+        "github": "https://github.com/yusufkaraaslan/Skill_Seekers"
+      }
+    },
+    {
+      "slug": "skills-repo",
+      "name": "Skills Repo Starter",
+      "type": "skill",
+      "description": "Starter template for building and publishing your own skills repo.",
+      "publisher": "spencerpauly",
+      "version": "1.0.0",
+      "tags": [
+        "template",
+        "starter",
+        "skills"
+      ],
+      "category": "ai",
+      "stars": 15,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "command": "npx skills add spencerpauly/skills-repo"
+      },
+      "links": {
+        "github": "https://github.com/spencerpauly/skills-repo"
+      }
+    },
+    {
+      "slug": "mcp-servers",
+      "name": "MCP Reference Servers",
+      "type": "mcp",
+      "description": "Model Context Protocol reference servers \u2014 filesystem, fetch, memory, git, and more.",
+      "publisher": "modelcontextprotocol",
+      "version": "1.0.0",
+      "tags": [
+        "mcp",
+        "reference",
+        "filesystem",
+        "memory"
+      ],
+      "category": "ai",
+      "stars": 88349,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "reference-servers",
+        "hint": "npx -y @modelcontextprotocol/server-filesystem <path> (one per server) \u2014 add to .cursor/mcp.json"
+      },
+      "links": {
+        "github": "https://github.com/modelcontextprotocol/servers"
+      }
+    },
+    {
+      "slug": "playwright-mcp",
+      "name": "Playwright MCP",
+      "type": "mcp",
+      "description": "Playwright MCP server \u2014 browser automation for agents: navigate, click, screenshot, assert.",
+      "publisher": "microsoft",
+      "version": "1.0.0",
+      "tags": [
+        "playwright",
+        "browser",
+        "automation",
+        "testing"
+      ],
+      "category": "testing",
+      "stars": 34964,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "playwright",
+        "hint": "npx @playwright/mcp@latest \u2014 add to .cursor/mcp.json"
+      },
+      "links": {
+        "github": "https://github.com/microsoft/playwright-mcp"
+      }
+    },
+    {
+      "slug": "exa-search-mcp",
+      "name": "Exa Search MCP",
+      "type": "mcp",
+      "description": "Exa MCP for web search and web crawling \u2014 semantic search results in agent context.",
+      "publisher": "exa-labs",
+      "version": "1.0.0",
+      "tags": [
+        "search",
+        "web",
+        "crawling",
+        "research"
+      ],
+      "category": "research",
+      "stars": 4696,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "exa",
+        "hint": "npx -y exa-mcp-server \u2014 requires EXA_API_KEY env var"
+      },
+      "links": {
+        "github": "https://github.com/exa-labs/exa-mcp-server"
+      }
+    },
+    {
+      "slug": "cloudflare-mcp",
+      "name": "Cloudflare MCP",
+      "type": "mcp",
+      "description": "Cloudflare MCP server \u2014 Workers, KV, R2, D1, and observability from your agent.",
+      "publisher": "cloudflare",
+      "version": "1.0.0",
+      "tags": [
+        "cloudflare",
+        "workers",
+        "devops"
+      ],
+      "category": "devops",
+      "stars": 3933,
+      "installs": 0,
+      "verified": true,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "cloudflare",
+        "hint": "npx mcp-remote https://observability.mcp.cloudflare.com/sse \u2014 see repo for all hosted servers"
+      },
+      "links": {
+        "github": "https://github.com/cloudflare/mcp-server-cloudflare"
+      }
+    },
+    {
+      "slug": "ida-pro-mcp",
+      "name": "IDA Pro MCP",
+      "type": "mcp",
+      "description": "AI-powered reverse engineering \u2014 IDA Pro bridge exposing disassembly and analysis to agents.",
+      "publisher": "mrexodia",
+      "version": "1.0.0",
+      "tags": [
+        "reverse-engineering",
+        "ida",
+        "security"
+      ],
+      "category": "security",
+      "stars": 10037,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "ida-pro",
+        "hint": "pip install ida-pro-mcp && ida-pro-mcp --install \u2014 see repo README"
+      },
+      "links": {
+        "github": "https://github.com/mrexodia/ida-pro-mcp"
+      }
+    },
+    {
+      "slug": "ghidra-mcp",
+      "name": "GhidraMCP",
+      "type": "mcp",
+      "description": "MCP server for Ghidra \u2014 decompile, rename, and analyze binaries from your agent.",
+      "publisher": "LaurieWired",
+      "version": "1.0.0",
+      "tags": [
+        "reverse-engineering",
+        "ghidra",
+        "security"
+      ],
+      "category": "security",
+      "stars": 9472,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "install": {
+        "mcp": "ghidra",
+        "hint": "Install the GhidraMCP plugin in Ghidra, then add bridge_mcp_ghidra.py as an MCP server"
+      },
+      "links": {
+        "github": "https://github.com/LaurieWired/GhidraMCP"
+      }
+    },
+    {
+      "slug": "kilo-marketplace",
+      "name": "Kilo Marketplace",
+      "type": "directory",
+      "description": "Curated collection of skills, MCP servers, and modes.",
+      "publisher": "Kilo-Org",
+      "version": "1.0.0",
+      "tags": [
+        "directory",
+        "marketplace",
+        "skills",
+        "mcp"
+      ],
+      "category": "ai",
+      "stars": 154,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "links": {
+        "homepage": "https://github.com/Kilo-Org/kilo-marketplace",
+        "github": "https://github.com/Kilo-Org/kilo-marketplace"
+      }
+    },
+    {
+      "slug": "skills-over-mcp",
+      "name": "Skills Over MCP",
+      "type": "directory",
+      "description": "Directory arguing for (and cataloging) agent skills as the lighter alternative to MCP servers.",
+      "publisher": "skillsovermcp",
+      "version": "1.0.0",
+      "tags": [
+        "directory",
+        "skills"
+      ],
+      "category": "ai",
+      "stars": 0,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "links": {
+        "homepage": "https://skillsovermcp.com"
+      }
+    },
+    {
+      "slug": "mcp-market",
+      "name": "MCP Market",
+      "type": "directory",
+      "description": "Marketplace directory of MCP servers, searchable by category and client.",
+      "publisher": "mcpmarket",
+      "version": "1.0.0",
+      "tags": [
+        "directory",
+        "mcp",
+        "marketplace"
+      ],
+      "category": "ai",
+      "stars": 0,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "links": {
+        "homepage": "https://mcpmarket.com"
+      }
+    },
+    {
+      "slug": "lobehub-skills",
+      "name": "LobeHub Skills Marketplace",
+      "type": "directory",
+      "description": "LobeHub's marketplace of agent skills for Claude Code and compatible runtimes.",
+      "publisher": "lobehub",
+      "version": "1.0.0",
+      "tags": [
+        "directory",
+        "skills",
+        "marketplace"
+      ],
+      "category": "ai",
+      "stars": 0,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "links": {
+        "homepage": "https://lobehub.com/skills"
+      }
+    },
+    {
+      "slug": "contextbolt-mcp-directory",
+      "name": "ContextBolt MCP Directory",
+      "type": "directory",
+      "description": "Searchable directory of MCP servers with setup instructions per client.",
+      "publisher": "contextbolt",
+      "version": "1.0.0",
+      "tags": [
+        "directory",
+        "mcp"
+      ],
+      "category": "ai",
+      "stars": 0,
+      "installs": 0,
+      "verified": false,
+      "runtimes": [
+        "cursor",
+        "claude",
+        "codex"
+      ],
+      "links": {
+        "homepage": "https://contextbolt.com/tools/mcp-server-directory/"
+      }
+    }
+  ]
+}

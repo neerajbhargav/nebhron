@@ -1,0 +1,26 @@
+schema: nebhron.bundle/v1
+name: workspace-stack
+version: 1.0.0
+description: >-
+  Personal workspace harness — Obsidian vault skills, crash-safe file-based
+  planning, Notion workspace MCP, and the MCP reference servers for
+  filesystem and memory.
+publisher: nebhron
+tags:
+  - workspace
+  - productivity
+  - notes
+  - planning
+agents:
+  - cursor
+  - claude
+  - codex
+resources:
+  - ref: obsidian-skills
+    type: skill
+  - ref: planning-with-files
+    type: skill
+  - ref: notion-mcp
+    type: mcp
+  - ref: mcp-servers
+    type: mcp

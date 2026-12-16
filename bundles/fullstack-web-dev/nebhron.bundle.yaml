@@ -1,0 +1,24 @@
+schema: nebhron.bundle/v1
+name: fullstack-web-dev
+version: 1.0.0
+description: >-
+  Everything you need for modern fullstack web development: Next.js App Router
+  patterns, Supabase Postgres best practices, and Vercel deployment MCP.
+publisher: nebhron
+tags:
+  - nextjs
+  - supabase
+  - vercel
+  - web
+  - fullstack
+agents:
+  - cursor
+  - claude
+  - codex
+resources:
+  - ref: nextjs-app-router
+    type: skill
+  - ref: supabase-postgres
+    type: skill
+  - ref: vercel-deploy
+    type: mcp

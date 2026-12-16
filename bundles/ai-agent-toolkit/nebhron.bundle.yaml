@@ -1,0 +1,27 @@
+schema: nebhron.bundle/v1
+name: ai-agent-toolkit
+version: 1.0.0
+description: >-
+  Essential AI agent tooling — Vercel AI SDK, Anthropic examples, Context7 docs
+  MCP, and Nebhron marketplace MCP for discovering more resources.
+publisher: nebhron
+tags:
+  - ai
+  - agents
+  - mcp
+  - sdk
+agents:
+  - cursor
+  - claude
+  - codex
+resources:
+  - ref: vercel-ai-sdk
+    type: skill
+  - ref: anthropic-skills-examples
+    type: skill
+  - ref: karpathy-guidelines
+    type: skill
+  - ref: context7-mcp
+    type: mcp
+  - ref: nebhron-mcp
+    type: mcp

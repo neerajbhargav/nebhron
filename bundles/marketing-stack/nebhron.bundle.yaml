@@ -1,0 +1,27 @@
+schema: nebhron.bundle/v1
+name: marketing-stack
+version: 1.0.0
+description: >-
+  Marketing agent harness — SEO and paid-ads audits, CRO and growth skills,
+  AI-writing cleanup, and Playwright browser automation for site checks.
+publisher: nebhron
+tags:
+  - marketing
+  - seo
+  - ads
+  - growth
+agents:
+  - cursor
+  - claude
+  - codex
+resources:
+  - ref: claude-seo
+    type: skill
+  - ref: claude-ads
+    type: skill
+  - ref: marketingskills-corey
+    type: skill
+  - ref: humanizer-writing
+    type: skill
+  - ref: playwright-mcp
+    type: mcp

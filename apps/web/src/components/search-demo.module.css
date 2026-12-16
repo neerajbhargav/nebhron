@@ -1,0 +1,98 @@
+.section {
+  max-width: 640px;
+  margin: 0 auto 4rem;
+}
+
+.mcpLabel {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-tertiary);
+  margin-bottom: 0.75rem;
+  font-family: var(--font-mono-stack);
+}
+
+.input {
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 0.85rem 1rem;
+  font-family: var(--font-mono-stack);
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.input:focus {
+  border-color: var(--border-active);
+}
+
+.input::placeholder {
+  color: var(--text-tertiary);
+}
+
+.results {
+  margin-top: 0.75rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  font-size: 0.8125rem;
+  color: var(--text-primary) !important;
+  transition: background 0.15s;
+}
+
+.row:last-child {
+  border-bottom: none;
+}
+
+.row:hover {
+  background: var(--bg-surface);
+}
+
+.badge {
+  font-size: 0.625rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+  grid-row: span 2;
+}
+
+.name {
+  font-weight: 500;
+}
+
+.verified {
+  color: var(--accent-secondary);
+  font-size: 0.75rem;
+}
+
+.hint {
+  grid-column: 2 / -1;
+  font-family: var(--font-mono-stack);
+  font-size: 0.6875rem;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.empty {
+  padding: 1.5rem;
+  text-align: center;
+  font-family: var(--font-mono-stack);
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}

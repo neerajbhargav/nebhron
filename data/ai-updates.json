@@ -1,0 +1,150 @@
+{
+  "fetchedAt": "2026-07-12T01:38:54.347Z",
+  "sources": [
+    "Hacker News",
+    "OpenAI",
+    "Google AI",
+    "The Verge",
+    "TechCrunch",
+    "arXiv cs.AI",
+    "Simon Willison",
+    "MIT Tech Review"
+  ],
+  "items": [
+    {
+      "id": "97e8fb8081fe",
+      "title": "sqlite-utils 4.1",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/11/sqlite-utils/#atom-everything",
+      "excerpt": "Release: sqlite-utils 4.1 The first dot-release since 4.0 a few days ago , introducing a number of minor new features. sqlite-utils insert and sqlite-utils upsert now accept a --code option for provid",
+      "publishedAt": "2026-07-11T23:50:20.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "015c66f9892c",
+      "title": "OpenAI bets on families as ChatGPT goes deeper into households",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/11/openai-bets-on-families-as-chatgpt-goes-deeper-into-households/",
+      "excerpt": "ChatGPT is hiring a dedicated product manager to build experiences for families, caregivers, and older adults, according to a job posting.",
+      "publishedAt": "2026-07-11T14:13:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "5fdf7a2e04f4",
+      "title": "Meta removes controversial AI feature on Instagram after backlash",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/10/meta-removes-controversial-ai-feature-on-instagram-after-backlash/",
+      "excerpt": "\"Our intent was to provide a useful creative tool and to give people control over whether their public content could be referenced in this way,\" the company said in a blog post. \"We've heard the feedb",
+      "publishedAt": "2026-07-10T23:55:07.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "6d85e2e3be1c",
+      "title": "Meta turns off the Instagram feature that let users make AI deepfakes of public accounts",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/964416/meta-instagram-ai-muse-image-deepfakes",
+      "excerpt": "Following significant backlash, Meta is turning off the feature it announced this week that let users generate AI images based on content from public Instagram accounts just by tagging them. The featu",
+      "publishedAt": "2026-07-10T23:49:50.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "7231fadcded6",
+      "title": "Apple sues OpenAI for allegedly stealing hardware secrets",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/964350/apple-openai-lawsuit-trade-secrets",
+      "excerpt": "Apple has sued OpenAI, alleging that engineers stole Apple secrets to advance the AI startup's hardware plans. In its complaint, Apple says it uncovered \"a pattern of theft of Apple's trade secrets by",
+      "publishedAt": "2026-07-10T21:36:51.000Z",
+      "category": "models"
+    },
+    {
+      "id": "3daaf068f42c",
+      "title": "Apple sues OpenAI over alleged trade secret theft",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/10/apple-sues-openai-over-alleged-trade-secret-theft/",
+      "excerpt": "Apple alleges the misconduct was directed by OpenAI's senior leadership, including a longtime former employee.",
+      "publishedAt": "2026-07-10T21:00:29.000Z",
+      "category": "models"
+    },
+    {
+      "id": "80680bdb66ab",
+      "title": "Open source AI matters more than ever, according to Hugging Face\u2019s Clem Delangue",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/podcast/open-source-ai-matters-more-than-ever-according-to-hugging-faces-clem-delangue/",
+      "excerpt": "Open source AI is booming, according to Hugging Face CEO Clem Delangue. The company has grown into something like a GitHub for AI in recent years, where AI builders can share and download open models ",
+      "publishedAt": "2026-07-10T19:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "215c84d847ed",
+      "title": "SK Hynix raises $26.5B in the biggest foreign IPO in US history, is urged to build new US fabs",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/10/sk-hynix-raises-26-5b-in-the-biggest-foreign-ipo-in-us-history-is-urged-to-build-new-us-fabs/",
+      "excerpt": "The AI chip boom just produced its biggest Wall Street moment yet. Now SK Hynix and Samsung are being asked to build U.S. factories.",
+      "publishedAt": "2026-07-10T17:17:12.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "a1a78491d4be",
+      "title": "Quoting Nilay Patel",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/10/nilay-patel/#atom-everything",
+      "excerpt": "The reality is to make augmented reality glasses, you need to put a camera next to your eyes that is continuously recording everything you see and processing that to put information over it. There is ",
+      "publishedAt": "2026-07-10T17:05:26.000Z",
+      "category": "tools"
+    },
+    {
+      "id": "9dcf2f165520",
+      "title": "Hugging Face\u2019s CEO on why companies are done renting their AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/10/hugging-faces-ceo-on-why-companies-are-done-renting-their-ai/",
+      "excerpt": "Open source AI is booming, according to Hugging Face CEO Clem Delangue. The company has grown into something like a GitHub for AI in recent years, where AI builders can share and download open models ",
+      "publishedAt": "2026-07-10T14:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "e52e7a22c645",
+      "title": "Instagram\u2019s Adam Mosseri: If you don&#8217;t like AI, &#8216;then you shouldn&#8217;t have it in your feed&#8217;",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/963961/instagram-adam-mosseri-ai-feed-filters",
+      "excerpt": "Though Instagram head Adam Mosseri doesn't want to filter out AI content on the platform, he argues that you \"shouldn't have it in your feed\" if you don't like it. \"I don't think we should filter out ",
+      "publishedAt": "2026-07-10T13:45:02.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "b9d1e982c843",
+      "title": "Would you host part of an AI data center in your home?",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/963930/sunrun-distributed-ai-data-center",
+      "excerpt": "A solar and home energy storage company is expanding into AI data centers, but not by building one - instead, it's offering to pay its customers to put its compute units in their homes. Sunrun is laun",
+      "publishedAt": "2026-07-10T13:20:25.000Z",
+      "category": "industry"
+    },
+    {
+      "id": "521cb8f57272",
+      "title": "How Deutsche Telekom is rewiring telecommunications with AI",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/deutsche-telekom",
+      "excerpt": "How Deutsche Telekom is becoming an AI-native telco with OpenAI-transforming customer service, employee workflows, network operations, and the future of voice.",
+      "publishedAt": "2026-07-10T07:00:00.000Z",
+      "category": "models"
+    },
+    {
+      "id": "d175f5f47bd8",
+      "title": "Quoting OpenAI",
+      "source": "Simon Willison",
+      "url": "https://simonwillison.net/2026/Jul/10/openai/#atom-everything",
+      "excerpt": "[...] Work on web and mobile runs in the cloud. Work in the desktop app can also use local files and desktop apps with your permission. At launch, cloud Work conversations do not appear in desktop Wor",
+      "publishedAt": "2026-07-10T01:05:57.000Z",
+      "category": "models"
+    },
+    {
+      "id": "5390181be54f",
+      "title": "OpenAI says GPT 5.6 is the \u2018preferred model\u2019 for Microsoft Copilot 365 amid breakup chatter",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/07/09/openai-says-gpt-5-6-is-the-preferred-model-for-microsoft-copilot-amid-breakup-chatter/",
+      "excerpt": "OpenAI's new family of models will continue to power Microsoft's suite of workplace and productivity apps.",
+      "publishedAt": "2026-07-10T00:16:54.000Z",
+      "category": "models"
+    }
+  ]
+}

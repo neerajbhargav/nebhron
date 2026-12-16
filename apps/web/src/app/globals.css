@@ -1,0 +1,162 @@
+@import "tailwindcss";
+
+/* Nebhron · Nothing / Teenage Engineering / Nous
+   Dark, typography-led, one orange accent. No purple AI, no Inter. */
+:root {
+  --bg-base: #0a0a0a;
+  --bg-elevated: #0a0a0a;
+  --bg-surface: #0a0a0a;
+  --bg-terminal: #0d0d0d;
+  --border-subtle: #2a2a2a;
+  --border-active: #3a3a3a;
+  --text-primary: #f5f5f0;
+  --text-secondary: #8a8a85;
+  --text-tertiary: #5a5a55;
+  --accent-primary: #ff6b35;
+  --accent-secondary: #8a8a85;
+  --accent-warning: #8a8a85;
+  --grid-line: #121212;
+
+  /* Type labels stay mono-neutral — no rainbow cats */
+  --cat-skill: #8a8a85;
+  --cat-mcp: #8a8a85;
+  --cat-rule: #8a8a85;
+  --cat-hook: #8a8a85;
+  --cat-bundle: #8a8a85;
+  --cat-directory: #8a8a85;
+
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  --font-mono-stack: var(--font-geist-mono), ui-monospace, monospace;
+  --font-display-stack: var(--font-geist-sans), system-ui, sans-serif;
+
+  --bg: var(--bg-base);
+  --fg: var(--text-primary);
+  --muted: var(--text-secondary);
+  --accent: var(--accent-primary);
+  --card: var(--bg-base);
+  --border: var(--border-subtle);
+
+  --background: 0 0% 3.9%;
+  --foreground: 60 20% 95%;
+  --card-bg: 0 0% 3.9%;
+  --card-foreground: 60 20% 95%;
+  --popover: 0 0% 3.9%;
+  --popover-foreground: 60 20% 95%;
+  --primary: 16 100% 60%;
+  --primary-foreground: 0 0% 4%;
+  --secondary: 0 0% 7%;
+  --secondary-foreground: 60 20% 95%;
+  --muted-bg: 0 0% 7%;
+  --muted-foreground: 60 5% 53%;
+  --accent-bg: 0 0% 7%;
+  --accent-foreground: 60 20% 95%;
+  --destructive: 0 72% 51%;
+  --destructive-foreground: 60 20% 95%;
+  --border-hsl: 0 0% 16%;
+  --input: 0 0% 16%;
+  --ring: 16 100% 60%;
+  --radius: 0.125rem;
+}
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card-bg));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted-bg));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent-bg));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border-hsl));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --color-nebhron: #ff6b35;
+  --color-nebhron-fg: #0a0a0a;
+  --color-surface: #0a0a0a;
+  --color-surface-2: #111111;
+  --color-ink: #f5f5f0;
+  --color-ink-muted: #8a8a85;
+  --color-ink-faint: #5a5a55;
+  --color-line: #2a2a2a;
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --radius-sm: 0;
+  --radius-md: 0.125rem;
+  --radius-lg: 0.125rem;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  min-height: 100dvh;
+}
+
+h1,
+h2,
+h3 {
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+a:hover {
+  color: var(--text-primary);
+}
+
+code,
+pre {
+  font-family: var(--font-mono-stack);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent-primary) 28%, transparent);
+}
+
+:focus-visible {
+  outline: 1px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

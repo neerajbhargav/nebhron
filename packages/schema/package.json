@@ -1,0 +1,17 @@
+{
+  "name": "@nebhron/schema",
+  "version": "0.1.0",
+  "description": "JSON Schema for Nebhron bundle and resource manifests",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./bundle": "./nebhron.bundle.schema.json",
+    "./resource": "./nebhron.resource.schema.json"
+  },
+  "files": [
+    "index.js",
+    "nebhron.bundle.schema.json",
+    "nebhron.resource.schema.json"
+  ]
+}

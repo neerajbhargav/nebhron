@@ -1,0 +1,21 @@
+{
+  "id": "security-stack",
+  "name": "Security Stack",
+  "description": "Reverse-engineering and security analysis harness — IDA Pro and Ghidra MCP bridges for agent-driven binary analysis.",
+  "bundle": "security-stack",
+  "publisher": "nebhron",
+  "tags": ["security", "reverse-engineering", "binary-analysis"],
+  "agents": ["cursor", "claude", "codex"],
+  "featured": false,
+  "installCommand": "npx nebhron install security-stack --apply -y",
+  "mcpSnippet": {
+    "nebhron": {
+      "command": "npx",
+      "args": ["-y", "@nebhron/mcp"]
+    }
+  },
+  "resources": [
+    "ida-pro-mcp",
+    "ghidra-mcp"
+  ]
+}

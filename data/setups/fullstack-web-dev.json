@@ -1,0 +1,21 @@
+{
+  "id": "fullstack-web-dev",
+  "name": "Full-Stack Web Dev",
+  "description": "Modern fullstack web development — Next.js App Router, Supabase Postgres, and Vercel deployment MCP.",
+  "bundle": "fullstack-web-dev",
+  "publisher": "nebhron",
+  "tags": ["nextjs", "supabase", "vercel", "web"],
+  "agents": ["cursor", "claude", "codex"],
+  "featured": true,
+  "installCommand": "npx nebhron install fullstack-web-dev --apply -y",
+  "mcpSnippet": {
+    "nebhron": {
+      "command": "npx",
+      "args": ["-y", "@nebhron/mcp"]
+    },
+    "vercel": {
+      "url": "https://mcp.vercel.com"
+    }
+  },
+  "resources": ["nextjs-app-router", "supabase-postgres", "vercel-deploy"]
+}

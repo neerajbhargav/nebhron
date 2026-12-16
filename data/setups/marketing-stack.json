@@ -1,0 +1,28 @@
+{
+  "id": "marketing-stack",
+  "name": "Marketing Stack",
+  "description": "Marketing agent harness — SEO and paid-ads audits, CRO and growth skills, AI-writing cleanup, and Playwright browser automation.",
+  "bundle": "marketing-stack",
+  "publisher": "nebhron",
+  "tags": ["marketing", "seo", "ads", "growth"],
+  "agents": ["cursor", "claude", "codex"],
+  "featured": true,
+  "installCommand": "npx nebhron install marketing-stack --apply -y",
+  "mcpSnippet": {
+    "nebhron": {
+      "command": "npx",
+      "args": ["-y", "@nebhron/mcp"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["@playwright/mcp@latest"]
+    }
+  },
+  "resources": [
+    "claude-seo",
+    "claude-ads",
+    "marketingskills-corey",
+    "humanizer-writing",
+    "playwright-mcp"
+  ]
+}

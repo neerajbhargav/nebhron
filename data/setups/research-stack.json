@@ -1,0 +1,28 @@
+{
+  "id": "research-stack",
+  "name": "Research Stack",
+  "description": "Deep research harness — academic and AI research skills, scientific agent workflows, last-30-days trend research, and Exa search MCP.",
+  "bundle": "research-stack",
+  "publisher": "nebhron",
+  "tags": ["research", "academic", "science", "search"],
+  "agents": ["cursor", "claude", "codex"],
+  "featured": true,
+  "installCommand": "npx nebhron install research-stack --apply -y",
+  "mcpSnippet": {
+    "nebhron": {
+      "command": "npx",
+      "args": ["-y", "@nebhron/mcp"]
+    },
+    "exa": {
+      "command": "npx",
+      "args": ["-y", "exa-mcp-server"]
+    }
+  },
+  "resources": [
+    "academic-research-skills",
+    "ai-research-skills",
+    "scientific-agent-skills",
+    "last30days-research",
+    "exa-search-mcp"
+  ]
+}

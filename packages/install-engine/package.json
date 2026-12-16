@@ -1,0 +1,10 @@
+{
+  "name": "@nebhron/install-engine",
+  "version": "0.1.0",
+  "description": "Nebhron install path resolver and lock file utilities",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js"
+  }
+}

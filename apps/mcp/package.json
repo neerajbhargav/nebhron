@@ -1,0 +1,26 @@
+{
+  "name": "@nebhron/mcp",
+  "version": "0.1.0",
+  "description": "Nebhron marketplace MCP server",
+  "type": "module",
+  "bin": {
+    "nebhron-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@nebhron/catalog": "*",
+    "@nebhron/schema": "*",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "@types/node": "^22.15.0"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nebhron.dev/schemas/nebhron.bundle.schema.json",
+  "title": "Nebhron Bundle Manifest",
+  "description": "Schema for nebhron.bundle.yaml — a curated collection of agent resources",
+  "type": "object",
+  "required": ["schema", "name", "version", "description", "resources"],
+  "additionalProperties": false,
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "nebhron.bundle/v1",
+      "description": "Manifest schema version"
+    },
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*[a-z0-9]$",
+      "description": "Bundle slug (kebab-case)"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+(-[a-zA-Z0-9.]+)?$",
+      "description": "Semver version"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 500
+    },
+    "publisher": {
+      "type": "string",
+      "description": "Publisher slug or GitHub org"
+    },
+    "tags": {
+      "type": "array",
+      "items": { "type": "string" },
+      "uniqueItems": true
+    },
+    "agents": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "enum": ["cursor", "claude", "codex", "windsurf", "copilot"]
+      },
+      "description": "Supported agent platforms"
+    },
+    "resources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["ref", "type"],
+        "additionalProperties": false,
+        "properties": {
+          "ref": {
+            "type": "string",
+            "description": "Resource slug or external package ref"
+          },
+          "type": {
+            "type": "string",
+            "enum": ["skill", "mcp", "hook", "subagent", "rule"]
+          },
+          "version": {
+            "type": "string",
+            "description": "Pin to specific resource version"
+          },
+          "optional": {
+            "type": "boolean",
+            "default": false
+          }
+        }
+      }
+    },
+    "postInstall": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Shell commands to run after install"
+    }
+  }
+}

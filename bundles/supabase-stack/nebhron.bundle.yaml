@@ -1,0 +1,23 @@
+schema: nebhron.bundle/v1
+name: supabase-stack
+version: 1.0.0
+description: >-
+  Full Supabase development harness — Postgres best practices, agent skills,
+  and the official Supabase MCP for schema and query work.
+publisher: nebhron
+tags:
+  - supabase
+  - postgres
+  - database
+  - mcp
+agents:
+  - cursor
+  - claude
+  - codex
+resources:
+  - ref: supabase-postgres
+    type: skill
+  - ref: supabase-agent-skills
+    type: skill
+  - ref: supabase-mcp
+    type: mcp

@@ -1,0 +1,58 @@
+.docs {
+  min-height: calc(100vh - 56px);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 2rem;
+}
+
+.docs h1 {
+  font-size: 2rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.lead {
+  color: var(--text-secondary);
+  font-size: 1.0625rem;
+  margin-bottom: 2.5rem;
+  line-height: 1.6;
+}
+
+.docs section {
+  margin-bottom: 2.5rem;
+}
+
+.docs h2 {
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.docs p {
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+  margin-bottom: 1rem;
+}
+
+.docs ul {
+  padding-left: 1.25rem;
+  color: var(--text-secondary);
+  font-size: 0.9375rem;
+}
+
+.docs li {
+  margin-bottom: 0.5rem;
+}
+
+.docs code {
+  font-family: var(--font-mono-stack);
+  font-size: 0.8125rem;
+  background: var(--bg-surface);
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+}
+
+.back {
+  font-size: 0.875rem;
+  color: var(--accent-primary) !important;
+}

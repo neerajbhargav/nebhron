@@ -1,0 +1,27 @@
+schema: nebhron.bundle/v1
+name: research-stack
+version: 1.0.0
+description: >-
+  Deep research harness — academic and AI research skills, scientific agent
+  workflows, last-30-days trend research, and Exa semantic web search MCP.
+publisher: nebhron
+tags:
+  - research
+  - academic
+  - science
+  - search
+agents:
+  - cursor
+  - claude
+  - codex
+resources:
+  - ref: academic-research-skills
+    type: skill
+  - ref: ai-research-skills
+    type: skill
+  - ref: scientific-agent-skills
+    type: skill
+  - ref: last30days-research
+    type: skill
+  - ref: exa-search-mcp
+    type: mcp

@@ -1,0 +1,30 @@
+node_modules/
+.next/
+dist/
+.turbo/
+.env
+.env.local
+.env.*.local
+.nebhron/lock.json
+.nebhron/stash.json
+.DS_Store
+*.log
+coverage/
+.vercel/
+*.tsbuildinfo
+apps/mcp/dist/
+
+# Contributor submission queues (local dev / pending review)
+data/submissions/**/*.json
+data/article-submissions/*.json
+!data/submissions/**/.gitkeep
+!data/article-submissions/.gitkeep
+
+# Private working materials — never push these to the public repo
+Web app design build/
+cursor_chat_*.json
+nebhron-launch-catalog.md
+IDEA.md
+
+# npm publish build output
+packages/cli/publish/
