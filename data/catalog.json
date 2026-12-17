@@ -65,7 +65,7 @@
         "performance"
       ],
       "category": "web",
-      "stars": 32781,
+      "stars": 36050,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -94,7 +94,7 @@
         "agents"
       ],
       "category": "ai",
-      "stars": 27439,
+      "stars": 28620,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -122,7 +122,7 @@
         "database"
       ],
       "category": "database",
-      "stars": 2903,
+      "stars": 3248,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -150,7 +150,7 @@
         "auth"
       ],
       "category": "database",
-      "stars": 2903,
+      "stars": 3248,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -177,7 +177,7 @@
         "guidelines"
       ],
       "category": "ai",
-      "stars": 222008,
+      "stars": 241729,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -205,7 +205,7 @@
         "examples"
       ],
       "category": "ai",
-      "stars": 182798,
+      "stars": 209035,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -232,7 +232,7 @@
         "e2e"
       ],
       "category": "testing",
-      "stars": 14474,
+      "stars": 16077,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -290,7 +290,7 @@
         "mcp"
       ],
       "category": "database",
-      "stars": 2968,
+      "stars": 3062,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -318,7 +318,7 @@
         "devops"
       ],
       "category": "devops",
-      "stars": 33831,
+      "stars": 35351,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -347,7 +347,7 @@
         "productivity"
       ],
       "category": "ai",
-      "stars": 4673,
+      "stars": 4753,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -375,7 +375,7 @@
         "libraries"
       ],
       "category": "ai",
-      "stars": 63456,
+      "stars": 66559,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -430,7 +430,7 @@
         "unit"
       ],
       "category": "testing",
-      "stars": 5996,
+      "stars": 6154,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -459,7 +459,7 @@
         "devops"
       ],
       "category": "devops",
-      "stars": 311,
+      "stars": 375,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -486,7 +486,7 @@
         "writing"
       ],
       "category": "research",
-      "stars": 53369,
+      "stars": 61033,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -514,7 +514,7 @@
         "engineering"
       ],
       "category": "research",
-      "stars": 13797,
+      "stars": 15297,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -542,7 +542,7 @@
         "design"
       ],
       "category": "design",
-      "stars": 7473,
+      "stars": 7766,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -570,7 +570,7 @@
         "prompting"
       ],
       "category": "ai",
-      "stars": 114167,
+      "stars": 127266,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -598,7 +598,7 @@
         "audit"
       ],
       "category": "marketing",
-      "stars": 10293,
+      "stars": 11861,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -626,7 +626,7 @@
         "audit"
       ],
       "category": "marketing",
-      "stars": 19611,
+      "stars": 36123,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -654,7 +654,7 @@
         "skills-pack"
       ],
       "category": "web",
-      "stars": 11993,
+      "stars": 12733,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -682,7 +682,7 @@
         "plugins"
       ],
       "category": "ai",
-      "stars": 28505,
+      "stars": 31374,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -711,7 +711,7 @@
         "harness"
       ],
       "category": "ai",
-      "stars": 285814,
+      "stars": 324298,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -739,7 +739,7 @@
         "multi-runtime"
       ],
       "category": "ai",
-      "stars": 131813,
+      "stars": 162093,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -767,7 +767,7 @@
         "editing"
       ],
       "category": "marketing",
-      "stars": 59348,
+      "stars": 81809,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -795,7 +795,7 @@
         "social"
       ],
       "category": "research",
-      "stars": 65015,
+      "stars": 85344,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -824,7 +824,7 @@
         "seo"
       ],
       "category": "marketing",
-      "stars": 55853,
+      "stars": 66897,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -852,7 +852,7 @@
         "productivity"
       ],
       "category": "workspace",
-      "stars": 49890,
+      "stars": 59152,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -861,10 +861,10 @@
         "codex"
       ],
       "install": {
-        "command": "npx skills add kepano/obsidian-skills"
+        "command": "npx skills add obsidianmd/obsidian-skills"
       },
       "links": {
-        "github": "https://github.com/kepano/obsidian-skills"
+        "github": "https://github.com/obsidianmd/obsidian-skills"
       }
     },
     {
@@ -880,7 +880,7 @@
         "workflow"
       ],
       "category": "workspace",
-      "stars": 27571,
+      "stars": 28647,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -908,7 +908,7 @@
         "agents"
       ],
       "category": "research",
-      "stars": 53626,
+      "stars": 60848,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -936,7 +936,7 @@
         "conversion"
       ],
       "category": "ai",
-      "stars": 15195,
+      "stars": 15523,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -964,7 +964,7 @@
         "skills"
       ],
       "category": "ai",
-      "stars": 25,
+      "stars": 29,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -993,7 +993,7 @@
         "memory"
       ],
       "category": "ai",
-      "stars": 91462,
+      "stars": 92970,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1023,7 +1023,7 @@
         "testing"
       ],
       "category": "testing",
-      "stars": 38483,
+      "stars": 41169,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1053,7 +1053,7 @@
         "research"
       ],
       "category": "research",
-      "stars": 5158,
+      "stars": 5345,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1082,7 +1082,7 @@
         "devops"
       ],
       "category": "devops",
-      "stars": 4402,
+      "stars": 4545,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1111,7 +1111,7 @@
         "security"
       ],
       "category": "security",
-      "stars": 13077,
+      "stars": 13783,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1140,7 +1140,7 @@
         "security"
       ],
       "category": "security",
-      "stars": 11469,
+      "stars": 12306,
       "installs": 0,
       "verified": true,
       "runtimes": [
@@ -1170,7 +1170,7 @@
         "mcp"
       ],
       "category": "ai",
-      "stars": 195,
+      "stars": 223,
       "installs": 0,
       "verified": true,
       "runtimes": [

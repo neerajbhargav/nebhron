@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-10-22T03:39:59.205Z",
+  "checkedAt": "2026-12-17T20:10:02.802Z",
   "resources": 44,
   "passed": 38,
   "failed": 0,
@@ -63,8 +63,8 @@
         }
       ],
       "repo": "vercel-labs/agent-skills",
-      "stars": 32781,
-      "sha": "063bee94c3f4df8453406c830b0a7df0f2860278",
+      "stars": 36050,
+      "sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
       "status": "pass"
     },
     {
@@ -84,12 +84,12 @@
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "skills/use-ai-sdk/SKILL.md"
+          "detail": "skills/ai-sdk/SKILL.md"
         }
       ],
       "repo": "vercel/ai",
-      "stars": 27439,
-      "sha": "36e4ce7c7f4c2a51676167634adb8c4eb3b18e77",
+      "stars": 28620,
+      "sha": "8e2562c0975405e328b4852efb68d8a4f719bba2",
       "status": "pass"
     },
     {
@@ -113,7 +113,7 @@
         }
       ],
       "repo": "supabase/agent-skills",
-      "stars": 2903,
+      "stars": 3248,
       "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "status": "pass"
     },
@@ -138,7 +138,7 @@
         }
       ],
       "repo": "supabase/agent-skills",
-      "stars": 2903,
+      "stars": 3248,
       "sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "status": "pass"
     },
@@ -163,7 +163,7 @@
         }
       ],
       "repo": "multica-ai/andrej-karpathy-skills",
-      "stars": 222008,
+      "stars": 241729,
       "sha": "2c606141936f1eeef17fa3043a72095b4765b9c2",
       "status": "pass"
     },
@@ -188,8 +188,8 @@
         }
       ],
       "repo": "anthropics/skills",
-      "stars": 182798,
-      "sha": "dbd4588f9e1033efb41dad4bef2f7947c8993d44",
+      "stars": 209035,
+      "sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "status": "pass"
     },
     {
@@ -213,8 +213,8 @@
         }
       ],
       "repo": "microsoft/playwright-cli",
-      "stars": 14474,
-      "sha": "b1a5903c5b633b8c9f843ad7b629c2a78437040c",
+      "stars": 16077,
+      "sha": "d959ce0253a77c2d3762a7d723991c27b42911b4",
       "status": "pass"
     },
     {
@@ -235,11 +235,11 @@
         {
           "name": "npm-package",
           "ok": true,
-          "detail": "npm @supabase/mcp-server-supabase@0.14.0"
+          "detail": "npm @supabase/mcp-server-supabase@0.22.0"
         }
       ],
       "repo": "supabase/mcp",
-      "stars": 2968,
+      "stars": 3062,
       "status": "pass"
     },
     {
@@ -253,7 +253,7 @@
         }
       ],
       "repo": "github/github-mcp-server",
-      "stars": 33831,
+      "stars": 35351,
       "status": "pass"
     },
     {
@@ -268,11 +268,11 @@
         {
           "name": "npm-package",
           "ok": true,
-          "detail": "npm @notionhq/notion-mcp-server@2.5.2"
+          "detail": "npm @notionhq/notion-mcp-server@2.6.2"
         }
       ],
       "repo": "makenotion/notion-mcp-server",
-      "stars": 4673,
+      "stars": 4753,
       "status": "pass"
     },
     {
@@ -287,11 +287,11 @@
         {
           "name": "npm-package",
           "ok": true,
-          "detail": "npm @upstash/context7-mcp@4.4.4"
+          "detail": "npm @upstash/context7-mcp@4.9.14"
         }
       ],
       "repo": "upstash/context7",
-      "stars": 63456,
+      "stars": 66559,
       "status": "pass"
     },
     {
@@ -321,8 +321,8 @@
         }
       ],
       "repo": "antfu/skills",
-      "stars": 5996,
-      "sha": "feb0f3aba6566426f12230e7fc7a10d97c1293bb",
+      "stars": 6154,
+      "sha": "33347c73b1227a4e15ee653fc4d617ac2e820b86",
       "status": "pass"
     },
     {
@@ -346,8 +346,8 @@
         }
       ],
       "repo": "vercel/vercel-plugin",
-      "stars": 311,
-      "sha": "6400c27898f28197a235fc1c93ecf53d86df2d40",
+      "stars": 375,
+      "sha": "795cefe50d009c9a466529f7c64ff79643d3c163",
       "status": "pass"
     },
     {
@@ -371,8 +371,8 @@
         }
       ],
       "repo": "Imbad0202/academic-research-skills",
-      "stars": 53369,
-      "sha": "3224a27a2571cefef0fddfd437004cb006f2b0cb",
+      "stars": 61033,
+      "sha": "a7a917e6922b31dc0570717a5c61f75c4a4f6388",
       "status": "pass"
     },
     {
@@ -396,7 +396,7 @@
         }
       ],
       "repo": "Orchestra-Research/AI-Research-SKILLs",
-      "stars": 13797,
+      "stars": 15297,
       "sha": "773a52944ba4747a18bd4ae9ade53fff041adcbc",
       "status": "pass"
     },
@@ -421,7 +421,7 @@
         }
       ],
       "repo": "Cocoon-AI/architecture-diagram-generator",
-      "stars": 7473,
+      "stars": 7766,
       "sha": "4b9087d55268c79a935105439dbcd37b630fc3f3",
       "status": "pass"
     },
@@ -446,8 +446,8 @@
         }
       ],
       "repo": "JuliusBrussee/caveman",
-      "stars": 114167,
-      "sha": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+      "stars": 127266,
+      "sha": "c5fea1e0b4f1a619f1c92f0ca5faa78d746bff97",
       "status": "pass"
     },
     {
@@ -471,8 +471,8 @@
         }
       ],
       "repo": "AgriciDaniel/claude-ads",
-      "stars": 10293,
-      "sha": "fc3908e786c318776df89a3a098333da377364be",
+      "stars": 11861,
+      "sha": "c2b4bd3f2194a4d8de8b9f015d9806b0cb71f9e8",
       "status": "pass"
     },
     {
@@ -492,12 +492,12 @@
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "35 SKILL.md file(s)"
+          "detail": "38 SKILL.md file(s)"
         }
       ],
       "repo": "AgriciDaniel/claude-seo",
-      "stars": 19611,
-      "sha": "23a2a811f874361d228fc2681acfc0ad66272736",
+      "stars": 36123,
+      "sha": "f599db7b1f4dbc3208ae0991792fc4b52181290a",
       "status": "pass"
     },
     {
@@ -517,12 +517,12 @@
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "67 SKILL.md file(s)"
+          "detail": "71 SKILL.md file(s)"
         }
       ],
       "repo": "Jeffallan/claude-skills",
-      "stars": 11993,
-      "sha": "02b05028ba6c93f7aed45314b15c0dd5abead9d6",
+      "stars": 12733,
+      "sha": "1baa9a2c0193cbaf955a175e8415380d41f3803e",
       "status": "pass"
     },
     {
@@ -542,12 +542,12 @@
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "866 SKILL.md file(s)"
+          "detail": "502 SKILL.md file(s)"
         }
       ],
       "repo": "alirezarezvani/claude-skills",
-      "stars": 28505,
-      "sha": "27cfcd0fb0a41f60adffcbd5271fdf8839f86ed2",
+      "stars": 31374,
+      "sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
       "status": "pass"
     },
     {
@@ -567,12 +567,12 @@
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "1062 SKILL.md file(s)"
+          "detail": "1092 SKILL.md file(s)"
         }
       ],
       "repo": "affaan-m/ECC",
-      "stars": 285814,
-      "sha": "90606c8315ee09cafc303515c5f33024db6b9882",
+      "stars": 324298,
+      "sha": "9e53ecea6400ec3ded1c1dfeaff1a88ed7b50b79",
       "status": "pass"
     },
     {
@@ -586,7 +586,7 @@
         }
       ],
       "repo": "Graphify-Labs/graphify",
-      "stars": 131813,
+      "stars": 162093,
       "status": "pass"
     },
     {
@@ -606,12 +606,12 @@
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "1 SKILL.md file(s)"
+          "detail": "2 SKILL.md file(s)"
         }
       ],
       "repo": "blader/humanizer",
-      "stars": 59348,
-      "sha": "8c307f367c91bd974002f10f2be2965d642c13df",
+      "stars": 81809,
+      "sha": "a7d8ee075f06e624024beac0d4485b179a5e16ab",
       "status": "pass"
     },
     {
@@ -635,8 +635,8 @@
         }
       ],
       "repo": "mvanhorn/last30days-skill",
-      "stars": 65015,
-      "sha": "0f524f122b4cb3f90015e8043a9d7667d5c2ed5c",
+      "stars": 85344,
+      "sha": "736e2ea715d52645f14542f448980166d49d5a05",
       "status": "pass"
     },
     {
@@ -656,12 +656,12 @@
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "52 SKILL.md file(s)"
+          "detail": "53 SKILL.md file(s)"
         }
       ],
       "repo": "coreyhaines31/marketingskills",
-      "stars": 55853,
-      "sha": "e85f3cbc2e4a79bf33b2a12e9bdd9087d414735b",
+      "stars": 66897,
+      "sha": "90606af73c0848bc7d86e011a2e305c83961e0b3",
       "status": "pass"
     },
     {
@@ -671,22 +671,22 @@
         {
           "name": "install-command",
           "ok": true,
-          "detail": "npx skills add kepano/obsidian-skills"
+          "detail": "npx skills add obsidianmd/obsidian-skills"
         },
         {
           "name": "github-repo",
           "ok": true,
-          "detail": "kepano/obsidian-skills"
+          "detail": "obsidianmd/obsidian-skills"
         },
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "6 SKILL.md file(s)"
+          "detail": "7 SKILL.md file(s)"
         }
       ],
-      "repo": "kepano/obsidian-skills",
-      "stars": 49890,
-      "sha": "3ccff5338ea700537839b21900aa5358a0402c98",
+      "repo": "obsidianmd/obsidian-skills",
+      "stars": 59152,
+      "sha": "43d0e1faa2c671b07264cfd5e2406d6f5745eba5",
       "status": "pass"
     },
     {
@@ -706,12 +706,12 @@
         {
           "name": "skill-path",
           "ok": true,
-          "detail": "18 SKILL.md file(s)"
+          "detail": "19 SKILL.md file(s)"
         }
       ],
       "repo": "OthmanAdi/planning-with-files",
-      "stars": 27571,
-      "sha": "de837a95cc845b6341a6cbfd902a89a8190c568e",
+      "stars": 28647,
+      "sha": "5ccd672eb06a2cfd339b477bbf65803029127c42",
       "status": "pass"
     },
     {
@@ -735,8 +735,8 @@
         }
       ],
       "repo": "K-Dense-AI/scientific-agent-skills",
-      "stars": 53626,
-      "sha": "593377bb048752abb0152deab9fbb1083a6087df",
+      "stars": 60848,
+      "sha": "157fc7be3a4b6784821be0b58fa19d69b26990e0",
       "status": "pass"
     },
     {
@@ -760,8 +760,8 @@
         }
       ],
       "repo": "yusufkaraaslan/Skill_Seekers",
-      "stars": 15195,
-      "sha": "5b5d8dfca263fa76e6daae9f292890b311ef36aa",
+      "stars": 15523,
+      "sha": "64140df0668dc5bfe2409ae68b74701248247c99",
       "status": "pass"
     },
     {
@@ -785,8 +785,8 @@
         }
       ],
       "repo": "spencerpauly/skills-repo",
-      "stars": 25,
-      "sha": "9b95990cfcba1f9ef46f17656c580f473a9e3f9f",
+      "stars": 29,
+      "sha": "dcbf8904edeb3d407f7c797a85ff72c8e803e0ae",
       "status": "pass"
     },
     {
@@ -800,7 +800,7 @@
         }
       ],
       "repo": "modelcontextprotocol/servers",
-      "stars": 91462,
+      "stars": 92970,
       "status": "pass"
     },
     {
@@ -814,7 +814,7 @@
         }
       ],
       "repo": "microsoft/playwright-mcp",
-      "stars": 38483,
+      "stars": 41169,
       "status": "pass"
     },
     {
@@ -828,7 +828,7 @@
         }
       ],
       "repo": "exa-labs/exa-mcp-server",
-      "stars": 5158,
+      "stars": 5345,
       "status": "pass"
     },
     {
@@ -842,7 +842,7 @@
         }
       ],
       "repo": "cloudflare/mcp-server-cloudflare",
-      "stars": 4402,
+      "stars": 4545,
       "status": "pass"
     },
     {
@@ -856,7 +856,7 @@
         }
       ],
       "repo": "mrexodia/ida-pro-mcp",
-      "stars": 13077,
+      "stars": 13783,
       "status": "pass"
     },
     {
@@ -870,7 +870,7 @@
         }
       ],
       "repo": "LaurieWired/GhidraMCP",
-      "stars": 11469,
+      "stars": 12306,
       "status": "pass"
     },
     {
@@ -884,7 +884,7 @@
         }
       ],
       "repo": "Kilo-Org/kilo-marketplace",
-      "stars": 195,
+      "stars": 223,
       "status": "pass"
     },
     {
