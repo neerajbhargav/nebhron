@@ -25,6 +25,7 @@ export type BundleResource = {
   name: string;
   description: string;
   tags: string[];
+  verified: boolean;
   install: {
     type: string;
     value: string;

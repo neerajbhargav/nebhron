@@ -1,44 +1,41 @@
-import { execSync } from "node:child_process";
+import { execFileSync } from "node:child_process";
 import { writeFileSync, mkdirSync, existsSync, readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { getBundle } from "@nebhron/catalog";
 import {
   detectAgents,
   resolveInstallPath,
+  parseInstallCommand,
   LOCK_FILE,
   AGENT_PATHS,
+  MCP_SERVERS,
 } from "@nebhron/install-engine";
 
-function loadExistingLock(cwd) {
+// ponytail: execFile without a shell finds `npx` on POSIX only; Windows needs npx.cmd handling.
+const runInstaller = (file, args, opts) => execFileSync(file, args, { ...opts, stdio: "inherit" });
+
+export function loadExistingLock(cwd) {
   const lockPath = join(cwd, LOCK_FILE);
   if (!existsSync(lockPath)) return { version: 1, bundles: {} };
   try {
-    return JSON.parse(readFileSync(lockPath, "utf-8"));
+    const lock = JSON.parse(readFileSync(lockPath, "utf-8"));
+    return { version: 1, ...lock, bundles: lock.bundles ?? {} };
   } catch {
     return { version: 1, bundles: {} };
   }
 }
 
-function mergeMcpConfig(cwd, mcpName, agents = ["cursor"]) {
-  const defaults = {
-    nebhron: { command: "npx", args: ["-y", "@nebhron/mcp"] },
-    supabase: { command: "npx", args: ["-y", "@supabase/mcp-server-supabase"] },
-    vercel: { url: "https://mcp.vercel.com" },
-    context7: { command: "npx", args: ["-y", "@upstash/context7-mcp"] },
-    github: { command: "npx", args: ["-y", "@modelcontextprotocol/server-github"] },
-    notion: { command: "npx", args: ["-y", "@notionhq/notion-mcp-server"] },
-  };
-
-  if (!defaults[mcpName]) {
+/** Returns "configured" when every target agent has the server, else "manual". */
+function mergeMcpConfig(cwd, mcpName, agents) {
+  const server = MCP_SERVERS[mcpName];
+  if (!server) {
     console.log(`    → Manual MCP config needed for "${mcpName}"`);
-    return;
+    return "manual";
   }
 
-  const targetAgents = agents?.length ? agents : ["cursor"];
-
-  for (const agent of targetAgents) {
-    // Write to the detected agent's MCP config (claude → .mcp.json,
-    // cursor → .cursor/mcp.json, …); fall back to cursor's path.
+  let status = "configured";
+  for (const agent of agents) {
+    // claude → .mcp.json, cursor → .cursor/mcp.json, …; fall back to cursor's path.
     const relPath = AGENT_PATHS[agent]?.mcp ?? AGENT_PATHS.cursor.mcp;
     const mcpPath = join(cwd, relPath);
 
@@ -49,6 +46,7 @@ function mergeMcpConfig(cwd, mcpName, agents = ["cursor"]) {
         if (!config.mcpServers) config.mcpServers = {};
       } catch {
         console.log(`    ⚠ Could not parse ${relPath} - skipping MCP merge`);
+        status = "manual";
         continue;
       }
     }
@@ -58,21 +56,28 @@ function mergeMcpConfig(cwd, mcpName, agents = ["cursor"]) {
       continue;
     }
 
-    config.mcpServers[mcpName] = defaults[mcpName];
-    const mcpDir = dirname(mcpPath);
-    if (!existsSync(mcpDir)) mkdirSync(mcpDir, { recursive: true });
+    config.mcpServers[mcpName] = server;
+    mkdirSync(dirname(mcpPath), { recursive: true });
     writeFileSync(mcpPath, JSON.stringify(config, null, 2) + "\n");
     console.log(`    ✓ Added MCP "${mcpName}" to ${relPath}`);
   }
+  return status;
 }
 
+/**
+ * Plan (default) or apply a bundle install in `cwd`.
+ * `run` executes an allowlisted installer argv; tests pass a stub.
+ * Returns the lock object and the refs that failed.
+ */
 export async function installBundle(slug, options = {}) {
   const bundle = getBundle(slug);
   if (!bundle) {
     throw new Error(`Bundle not found: ${slug}. Try: nebhron search fullstack`);
   }
 
-  const cwd = process.cwd();
+  const cwd = options.cwd ?? process.cwd();
+  const run = options.run ?? runInstaller;
+  const apply = options.apply ?? process.argv.includes("--apply");
   const agents = options.agents?.length ? options.agents : detectAgents(cwd);
   const targetAgents = agents.length ? agents : ["cursor", "claude"];
 
@@ -86,8 +91,7 @@ export async function installBundle(slug, options = {}) {
     installedAt: new Date().toISOString(),
     resources: [],
   };
-
-  const apply = options.apply ?? process.argv.includes("--apply");
+  const failed = [];
 
   for (const resource of bundle.resources) {
     const paths = {};
@@ -95,53 +99,75 @@ export async function installBundle(slug, options = {}) {
       paths[agent] = resolveInstallPath(agent, resource.type);
     }
 
+    const install = resource.install;
     const installLine =
-      resource.install?.type === "command"
-        ? resource.install.value
-        : resource.install?.type === "mcp"
-          ? `mcp:${resource.install.value}`
+      install?.type === "command"
+        ? install.value
+        : install?.type === "mcp"
+          ? `mcp:${install.value}`
           : "(no install command)";
 
-    lock.bundles[slug].resources.push({
-      ref: resource.ref,
-      type: resource.type,
-      paths,
-      install: installLine,
-    });
+    let argv = null;
+    let rejected = null;
+    if (install?.type === "command") {
+      try {
+        argv = parseInstallCommand(install.value);
+      } catch (err) {
+        rejected = err.message;
+      }
+    }
 
     console.log(`  [${resource.type}] ${resource.ref} - ${resource.name}`);
     console.log(`    → ${installLine}`);
     for (const [agent, p] of Object.entries(paths)) {
       console.log(`    ${agent}: ${p}`);
     }
-    if (resource.install?.hint) {
-      console.log(`    hint: ${resource.install.hint}`);
-    }
+    if (install?.hint) console.log(`    hint: ${install.hint}`);
+    if (rejected) console.log(`    ✗ ${rejected}`);
     console.log();
 
-    if (apply && resource.install?.type === "command") {
-      console.log(`    Running: ${resource.install.value}`);
-      try {
-        execSync(resource.install.value, { cwd, stdio: "inherit" });
-        console.log(`    ✓ Installed ${resource.ref}`);
-      } catch {
-        console.error(`    ✗ Failed to run install for ${resource.ref}`);
+    let status = "none";
+    if (apply && install?.type === "command") {
+      if (rejected) {
+        status = "failed";
+      } else {
+        console.log(`    Running: ${argv.file} ${argv.args.join(" ")}`);
+        try {
+          run(argv.file, argv.args, { cwd });
+          status = "installed";
+          console.log(`    ✓ Installed ${resource.ref}\n`);
+        } catch {
+          status = "failed";
+          console.error(`    ✗ Failed to run install for ${resource.ref}\n`);
+        }
       }
-      console.log();
     }
+    if (apply && install?.type === "mcp") {
+      status = mergeMcpConfig(cwd, install.value, targetAgents);
+    }
+    if (status === "failed") failed.push(resource.ref);
 
-    if (apply && resource.install?.type === "mcp") {
-      mergeMcpConfig(cwd, resource.install.value, targetAgents);
-    }
+    lock.bundles[slug].resources.push({
+      ref: resource.ref,
+      type: resource.type,
+      paths,
+      install: installLine,
+      ...(apply ? { status } : {}),
+    });
   }
 
   if (apply) {
-    const lockDir = join(cwd, ".nebhron");
-    if (!existsSync(lockDir)) mkdirSync(lockDir, { recursive: true });
+    mkdirSync(join(cwd, ".nebhron"), { recursive: true });
     writeFileSync(join(cwd, LOCK_FILE), JSON.stringify(lock, null, 2) + "\n");
     console.log(`Wrote ${LOCK_FILE}`);
-    console.log("\nInstall applied. Run `nebhron doctor` to verify setup.");
+    if (failed.length) {
+      console.error(`\n${failed.length} install(s) failed: ${failed.join(", ")}`);
+    } else {
+      console.log("\nInstall applied. Run `nebhron doctor` to verify setup.");
+    }
   } else {
     console.log(`\nDry run complete - no files written. Re-run with --apply to install skills, merge MCP config, and write ${LOCK_FILE}.`);
   }
+
+  return { lock, failed };
 }

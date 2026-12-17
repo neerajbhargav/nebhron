@@ -1,64 +1,62 @@
 import { NextResponse } from "next/server";
 import { getRequestUser } from "@/lib/auth/request-user";
+import { resourceSubmissionRow } from "@/lib/auth/policy";
+import { verifyGitHubRepoAccess } from "@/lib/auth/github-verify";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
+import { createServiceSupabaseClient } from "@/lib/supabase/service";
 import { isSupabaseConfigured } from "@/lib/supabase/config";
 import { saveResourceSubmission } from "@/lib/submissions/file-store";
 
 export async function POST(request: Request) {
-  const { user, requiresAuth } = await getRequestUser();
-  if (requiresAuth && !user) {
-    return NextResponse.json({ error: "Not authenticated" }, { status: 401 });
-  }
-
+  const { user, providerToken } = await getRequestUser();
   if (!user) {
     return NextResponse.json({ error: "Not authenticated" }, { status: 401 });
   }
 
   const body = (await request.json()) as Record<string, unknown>;
-  const payload = {
-    userId: user.id,
-    email: user.email,
-    githubUsername:
-      user.user_metadata?.user_name ?? user.user_metadata?.preferred_username ?? null,
-    slug: body.slug,
-    name: body.name,
-    type: body.type,
-    description: body.description,
-    githubRepo: body.githubRepo,
-    manifest: body.manifest ?? {},
-    verified: body.verified ?? false,
-  };
-
-  if (!payload.slug || !payload.name || !payload.type || !payload.githubRepo) {
+  if (!body.slug || !body.name || !body.type || !body.githubRepo) {
     return NextResponse.json({ error: "Missing required fields" }, { status: 400 });
   }
 
+  // Never trust a client-sent "verified": check repo ownership here.
+  const githubUsername =
+    (user.user_metadata?.user_name as string | undefined) ??
+    (user.user_metadata?.preferred_username as string | undefined) ??
+    null;
+  const ownership = providerToken
+    ? await verifyGitHubRepoAccess(String(body.githubRepo), providerToken, githubUsername)
+    : null;
+  const verified = Boolean(ownership?.ok);
+
   if (isSupabaseConfigured()) {
-    const supabase = await createServerSupabaseClient();
+    // RLS only lets a user insert unverified rows, so a verified row needs
+    // the service role. Without that key the row is stored unverified.
+    const service = verified ? createServiceSupabaseClient() : null;
+    const supabase = service ?? (await createServerSupabaseClient());
     if (supabase) {
       const { data, error } = await supabase
         .from("resource_submissions")
-        .insert({
-          user_id: user.id,
-          slug: String(payload.slug),
-          name: String(payload.name),
-          type: String(payload.type),
-          description: String(payload.description ?? ""),
-          github_repo: String(payload.githubRepo),
-          manifest: payload.manifest,
-          verified: Boolean(payload.verified),
-          status: "pending",
-        })
+        .insert(resourceSubmissionRow(body, user.id, Boolean(service)))
         .select("id")
         .single();
 
       if (error) {
         return NextResponse.json({ error: error.message }, { status: 500 });
       }
-      return NextResponse.json({ id: data.id, storage: "supabase", status: "pending" });
+      return NextResponse.json({
+        id: data.id,
+        storage: "supabase",
+        status: "pending",
+        verified: Boolean(service),
+      });
     }
   }
 
-  const id = saveResourceSubmission(payload);
-  return NextResponse.json({ id, storage: "file", status: "pending" });
+  const id = saveResourceSubmission({
+    userId: user.id,
+    email: user.email,
+    githubUsername,
+    ...resourceSubmissionRow(body, user.id, verified),
+  });
+  return NextResponse.json({ id, storage: "file", status: "pending", verified });
 }

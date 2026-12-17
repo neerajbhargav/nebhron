@@ -7,6 +7,7 @@ import {
   initProject,
   addResource,
   doctorCheck,
+  verifyCommand,
 } from "../commands/index.js";
 
 const [, , command, ...args] = process.argv;
@@ -21,6 +22,7 @@ Usage:
   nebhron add <url>             Stash a GitHub repo or URL
   nebhron stash [list|add|rm]   Manage stashed resources
   nebhron doctor                Check agent setup health
+  nebhron verify [--write]      Check catalog repos, skill paths and npm packages
 
 Options:
   --apply                      Run installs (skills + MCP merge)
@@ -41,10 +43,11 @@ async function main() {
     process.exit(0);
   }
 
+  let result;
   try {
     switch (command) {
       case "init":
-        await initProject({
+        result = await initProject({
           yes: process.argv.includes("-y") || process.argv.includes("--yes"),
           apply: process.argv.includes("--apply"),
         });
@@ -58,7 +61,7 @@ async function main() {
           console.error("Error: bundle slug required. Example: nebhron install fullstack-web-dev");
           process.exit(1);
         }
-        await installBundle(slug, { apply: process.argv.includes("--apply") });
+        result = await installBundle(slug, { apply: process.argv.includes("--apply") });
         break;
       }
       case "add":
@@ -70,11 +73,15 @@ async function main() {
       case "doctor":
         await doctorCheck();
         break;
+      case "verify":
+        if (!(await verifyCommand(args))) process.exitCode = 1;
+        break;
       default:
         console.error(`Unknown command: ${command}`);
         console.log(HELP.trim());
         process.exit(1);
     }
+    if (result?.failed?.length) process.exitCode = 1;
   } catch (err) {
     console.error("Error:", err instanceof Error ? err.message : err);
     process.exit(1);

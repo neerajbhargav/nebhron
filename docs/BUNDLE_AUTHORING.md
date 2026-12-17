@@ -30,7 +30,7 @@ agents:
   - cursor
   - claude
 resources:
-  - ref: nextjs-app-router
+  - ref: react-best-practices
     type: skill
   - ref: vercel-deploy
     type: mcp

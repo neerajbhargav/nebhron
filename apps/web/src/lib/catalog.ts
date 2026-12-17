@@ -79,7 +79,7 @@ export function buildSearchItems() {
       name: b.name,
       type: "bundle",
       description: b.description,
-      verified: true,
+      verified: b.resources.every((r) => r.verified),
       install: `npx nebhron install ${b.slug}`,
       href: `/bundles/${b.slug}`,
     });
@@ -98,7 +98,7 @@ export function buildBrowseItems() {
       tags: b.tags,
       href: `/bundles/${b.slug}`,
       runtimes: b.agents,
-      verified: true,
+      verified: b.resources.every((r) => r.verified),
       install: `npx nebhron install ${b.slug}`,
     });
   }

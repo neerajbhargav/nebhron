@@ -12,7 +12,7 @@ type Props = {
 };
 
 /** Decorative page backdrop · images from public/backgrounds/ at low opacity */
-export function PageBackground({ page, className }: Props) {
+export function PageBackground({ page }: Pick<Props, "page">) {
   const config = getPageBackground(page);
   if (!config || config.type !== "image") return null;
 

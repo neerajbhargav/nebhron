@@ -53,7 +53,7 @@ export async function initProject(options = {}) {
   }
 
   console.log(`\nInstalling "${chosen.slug}"...\n`);
-  await installBundle(chosen.slug, {
+  return installBundle(chosen.slug, {
     apply: options.apply ?? process.argv.includes("--apply"),
   });
 }

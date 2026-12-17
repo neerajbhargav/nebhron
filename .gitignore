@@ -2,6 +2,7 @@ node_modules/
 .next/
 dist/
 .turbo/
+.cache/
 .env
 .env.local
 .env.*.local

@@ -93,6 +93,7 @@ function enrichResources(manifestResources) {
       name: meta?.name ?? entry.ref,
       description: meta?.description ?? "",
       tags: meta?.tags ?? [],
+      verified: meta?.verified ?? false,
       install,
     };
   });
